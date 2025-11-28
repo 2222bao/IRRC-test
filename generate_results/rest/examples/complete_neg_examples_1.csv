@@ -1,0 +1,9 @@
+negative_examples
+"Sentence:We laughed when he finally offered us a dessert menu and we left a 10 percent tip, which was generous, I feel. What is the sentiment polarity of the aspect dessert menu?
+Prediction:negative
+Correct answer:neutral
+Comment:The laughter indicates amusement, not dissatisfaction, when offered the dessert menu, suggesting a neutral sentiment.Your answer is incorrect."
+"Sentence:They used shredded cheese on top! What is the sentiment polarity of the aspect shredded cheese?
+Prediction:negative
+Correct answer:neutral
+Comment:The sentence's tone is neutral, as the mention of ""shredded cheese"" is a factual description without expressing a sentiment, either positive or negative.Your answer is incorrect."

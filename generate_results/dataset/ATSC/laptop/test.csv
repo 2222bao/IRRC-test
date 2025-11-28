@@ -1,0 +1,639 @@
+sentence,aspect,implicit,opinion_words,label
+"Boot time is super fast, around anywhere from 35 seconds to 1 minute.",Boot time,False,fast,positive
+tech support would not fix the problem unless I bought your plan for $150 plus.,tech support,False,not fix,negative
+Set up was easy.,Set up,False,easy,positive
+Did not enjoy the new Windows 8 and touchscreen functions.,Windows 8,False,not enjoy,negative
+Did not enjoy the new Windows 8 and touchscreen functions.,touchscreen functions,False,not enjoy,negative
+"Other than not being a fan of click pads (industry standard these days) and the lousy internal speakers, it's hard for me to find things about this notebook I don't like, especially considering the $350 price tag.",internal speakers,False,lousy,negative
+"Other than not being a fan of click pads (industry standard these days) and the lousy internal speakers, it's hard for me to find things about this notebook I don't like, especially considering the $350 price tag.",price tag,True,,positive
+"Other than not being a fan of click pads (industry standard these days) and the lousy internal speakers, it's hard for me to find things about this notebook I don't like, especially considering the $350 price tag.",click pads,True,,negative
+No installation disk (DVD) is included.,installation disk (DVD),True,,neutral
+"It's fast, light, and simple to use.",use,False,fast light simple,positive
+"Works well, and I am extremely happy to be back to an apple OS.",Works,False,well,positive
+"Works well, and I am extremely happy to be back to an apple OS.",apple OS,False,happy,positive
+Sure it's not light and slim but the features make up for it 100%.,features,False,not light and slim,positive
+"I am pleased with the fast log on, speedy WiFi connection and the long battery life (>6 hrs).",log on,False,pleased fast,positive
+"I am pleased with the fast log on, speedy WiFi connection and the long battery life (>6 hrs).",WiFi connection,False,pleased speedy,positive
+"I am pleased with the fast log on, speedy WiFi connection and the long battery life (>6 hrs).",battery life,False,pleased long,positive
+The Apple engineers have not yet discovered the delete key.,delete key,False,not yet discovered,negative
+Made interneting (part of my business) very difficult to maintain.,interneting,False,difficult,negative
+"Luckily, for all of us contemplating the decision, the Mac Mini is priced just right.",priced,False,right,positive
+"Super light, super sexy and everything just works.",works,True,,positive
+"Only problem that I had was that the track pad was not very good for me, I only had a problem once or twice with it, But probably my computer was a bit defective.",track pad,False,not very good,negative
+It is super fast and has outstanding graphics.,graphics,False,outstanding,positive
+But the mountain lion is just too slow.,mountain lion,False,slow,negative
+Strong build though which really adds to its durability.,durability,False,Strong,positive
+Strong build though which really adds to its durability.,build,False,Strong,positive
+The battery life is excellent- 6-7 hours without charging.,battery life,False,excellent,positive
+I've had my computer for 2 weeks already and it works perfectly.,works,False,perfectly,positive
+And I may be the only one but I am really liking Windows 8.,Windows 8,False,liking,positive
+The baterry is very longer.,baterry,False,longer,positive
+Its size is ideal and the weight is acceptable.,size,False,ideal,positive
+Its size is ideal and the weight is acceptable.,weight,False,acceptable,positive
+I can say that I am fully satisfied with the performance that the computer has supplied.,performance,False,satisfied,positive
+"This laptop has only 2 USB ports, and they are both on the same side.",USB ports,True,,negative
+It has so much more speed and the screen is very sharp.,speed,False,much more,positive
+It has so much more speed and the screen is very sharp.,screen,False,sharp,positive
+Everything I wanted and everything I needed and the price was great!,price,False,great,positive
+It's not inexpensive but the Hardware performance is impressive for a computer this small.,Hardware performance,False,impressive,positive
+"This thing is awesome, everything always works, everything is always easy to set up, everything is compatible, its literally everything I could ask for.",works,False,always,positive
+"This thing is awesome, everything always works, everything is always easy to set up, everything is compatible, its literally everything I could ask for.",set up,False,easy,positive
+Keyboard responds well to presses.,Keyboard,False,responds well,positive
+"Lastly, Windows 8 is annoying.",Windows 8,False,annoying,negative
+Everything is so easy and intuitive to setup or configure.,setup,False,easy intuitive,positive
+Everything is so easy and intuitive to setup or configure.,configure,False,easy intuitive,positive
+Biggest complaint is Windows 8 .,Windows 8,False,complaint,negative
+Only 2 usb ports...seems kind of...limited.,usb ports,False,limited,negative
+It has all the expected features and more +plus a wide screen and more than roomy keyboard.,features,False,expected,positive
+It has all the expected features and more +plus a wide screen and more than roomy keyboard.,screen,False,wide,positive
+It has all the expected features and more +plus a wide screen and more than roomy keyboard.,keyboard,False,roomy,positive
+Amazing Performance for anything I throw at it.,Performance,False,Amazing,positive
+The receiver was full of superlatives for the quality and performance.,quality,False,superlatives,positive
+The receiver was full of superlatives for the quality and performance.,performance,False,superlatives,positive
+I was extremely happy with the OS itself.,OS,False,happy,positive
+The new MBP offers great portability and gives us confidence that we are not going to need to purchase a new laptop in 18 months.,portability,False,great,positive
+"The criticism has waned, and now I'd be the first to recommend an Air for truly portable computing.",portable computing,False,recommend truly,positive
+I would have given it 5 starts was it not for the fact that it had Windows 8,Windows 8,True,,negative
+"MS Office 2011 for Mac is wonderful, well worth it.",MS Office 2011 for Mac,False,wonderful well worth,positive
+But the performance of Mac Mini is a huge disappointment.,performance,False,disappointment,negative
+They don't just look good; they deliver excellent performance.,look,False,good,positive
+They don't just look good; they deliver excellent performance.,performance,False,excellent,positive
+I have had it over a year now with out a Glitch of any kind..I love the lit up keys and screen display...this thing is Fast and clear as can be.,lit up keys,False,love Fast clear,positive
+I have had it over a year now with out a Glitch of any kind..I love the lit up keys and screen display...this thing is Fast and clear as can be.,screen display,False,love Fast clear,positive
+The Mountain Lion OS is not hard to figure out if you are familiar with Microsoft Windows.,Mountain Lion OS,False,not hard,positive
+The Mountain Lion OS is not hard to figure out if you are familiar with Microsoft Windows.,Microsoft Windows,False,familiar,neutral
+"However, I can refute that OSX is ""FAST"".",OSX,True,,negative
+Enjoy using Microsoft Office!,Microsoft Office,False,Enjoy,positive
+Incredible graphics and brilliant colors.,graphics,False,Incredible,positive
+Incredible graphics and brilliant colors.,colors,False,brilliant,positive
+Built-in apps are purely amazing.,Built-in apps,False,amazing,positive
+Cons: Screen resolution.,Screen resolution,True,,negative
+From the speed to the multi touch gestures this operating system beats Windows easily.,operating system,False,beats,positive
+From the speed to the multi touch gestures this operating system beats Windows easily.,Windows,True,,negative
+From the speed to the multi touch gestures this operating system beats Windows easily.,speed,True,,positive
+From the speed to the multi touch gestures this operating system beats Windows easily.,multi touch gestures,True,,positive
+I really like the size and I'm a fan of the ACERS.,size,False,like,positive
+"I opted for the SquareTrade 3-Year Computer Accidental Protection Warranty ($1500-2000) which also support ""accidents"" like drops and spills that are NOT covered by AppleCare.",SquareTrade 3-Year Computer Accidental Protection Warranty,False,support,positive
+"I opted for the SquareTrade 3-Year Computer Accidental Protection Warranty ($1500-2000) which also support ""accidents"" like drops and spills that are NOT covered by AppleCare.",AppleCare,False,NOT covered,negative
+It's light and easy to transport.,transport,False,light easy,positive
+Once you get past learning how to use the poorly designed Windows 8 Set-Up you may feel frustrated.,Windows 8 Set-Up,False,poorly designed frustrated,negative
+"It's been time for a new laptop, and the only debate was which size of the Mac laptops, and whether to spring for the retina display.",size,True,,neutral
+"It's been time for a new laptop, and the only debate was which size of the Mac laptops, and whether to spring for the retina display.",retina display,True,,neutral
+The reason why I choose apple MacBook because of their design and the aluminum casing.,design,True,,positive
+The reason why I choose apple MacBook because of their design and the aluminum casing.,aluminum casing,True,,positive
+The aluminum body sure makes it stand out.,aluminum body,False,stand out,positive
+"It is very easy to integrate bluetooth devices, and USB devices are recognized almost instantly.",integrate bluetooth devices,False,easy,positive
+"It is very easy to integrate bluetooth devices, and USB devices are recognized almost instantly.",USB devices,False,instantly,positive
+"And the fact that Apple is driving the 13"" RMBP with the Intel4000 graphic chip seems underpowered (to me.",Intel4000 graphic chip,False,underpowered,negative
+Apple removed the DVD drive Firewire port (will work with adapter) and put the SDXC slot in a silly position on the back.,DVD drive Firewire port,False,removed,neutral
+Apple removed the DVD drive Firewire port (will work with adapter) and put the SDXC slot in a silly position on the back.,adapter,True,,neutral
+Apple removed the DVD drive Firewire port (will work with adapter) and put the SDXC slot in a silly position on the back.,SDXC slot,False,silly,negative
+The durability of the laptop will make it worth the money.,durability,False,worth,positive
+Well designed and fast.,designed,False,Well,positive
+"But I was completely wrong, this computer is UNBELIEVABLE amazing and easy to use.",use,False,easy,positive
+Exactly as posted plus a great value.,value,False,great,positive
+The specs are pretty good too.,specs,False,good,positive
+"Apple is unmatched in product quality,aesthetics,craftmanship, and customer service.",product quality,False,unmatched,positive
+"Apple is unmatched in product quality,aesthetics,craftmanship, and customer service.",aesthetics,False,unmatched,positive
+"Apple is unmatched in product quality,aesthetics,craftmanship, and customer service.",craftmanship,False,unmatched,positive
+"Apple is unmatched in product quality,aesthetics,craftmanship, and customer service.",customer service,False,unmatched,positive
+It is a great size and amazing windows 8 included!,size,False,great,positive
+It is a great size and amazing windows 8 included!,windows 8,False,amazing,positive
+I do not like too much Windows 8.,Windows 8,False,not like,negative
+Startup times are incredibly long: over two minutes.,Startup times,False,long,negative
+Also stunning colors and speedy,colors,False,stunning,positive
+great price free shipping what else can i ask for!!,price,False,great,positive
+great price free shipping what else can i ask for!!,shipping,False,free,positive
+This mouse is terrific.,mouse,False,terrific,positive
+It is really thick around the battery.,battery,False,thick,neutral
+And windows 7 works like a charm.,windows 7,False,charm,positive
+":) Great product, great price, great delivery, and great service.",price,False,great,positive
+":) Great product, great price, great delivery, and great service.",delivery,False,great,positive
+":) Great product, great price, great delivery, and great service.",service,False,great,positive
+:] It arrived so fast and customer service was great.,customer service,False,great,positive
+tried windows 8 and hated it !!!,windows 8,False,hated,negative
+Set up was a breeze.,Set up,False,breeze,positive
+But I do NOT like Win8.,Win8,False,NOT like,negative
+I am still in the process of learning about its features.,features,True,,neutral
+"I had the same reasons as most PC users: the price, the overbearing restrictions of OSX and lack of support for games.",price,True,,negative
+"I had the same reasons as most PC users: the price, the overbearing restrictions of OSX and lack of support for games.",OSX,False,overbearing,negative
+"I had the same reasons as most PC users: the price, the overbearing restrictions of OSX and lack of support for games.",support for games,False,lack,negative
+"I wanted it for it's mobility and man, this little bad boy is very nice.",mobility,False,nice,positive
+I found the mini to be:Exceptionally easy to set up,set up,False,easy,positive
+Having USB3 is why I bought this Mini.,USB3,True,,positive
+The sound is nice and loud; I don't have any problems with hearing anything.,sound,False,nice loud,positive
+"It is very slim, the track pad is very much impressed with me.",track pad,False,slim impressed,positive
+The settings are not user-friendly either.,settings,False,not user-friendly,negative
+Thank goodness for OpenOffice!,OpenOffice,False,goodness,positive
+"Awesome form factor, great battery life, wonderful UX.",form factor,False,Awesome,positive
+"Awesome form factor, great battery life, wonderful UX.",battery life,False,great,positive
+"Awesome form factor, great battery life, wonderful UX.",UX,False,wonderful,positive
+i love the keyboard and the screen.,keyboard,False,love,positive
+i love the keyboard and the screen.,screen,False,love,positive
+"However, there are MAJOR issues with the touchpad which render the device nearly useless.",touchpad,False,issues useless,negative
+I've already upgraded o Mavericks and I am impressed with everything about this computer.,Mavericks,False,impressed,positive
+Not as fast as I would have expect for an i5.,i5,False,Not as fast,negative
+thanks for great service and shipping!,service,False,great,positive
+thanks for great service and shipping!,shipping,False,great,positive
+"The performance seems quite good, and built-in applications like iPhoto work great with my phone and camera.",performance,False,good,positive
+"The performance seems quite good, and built-in applications like iPhoto work great with my phone and camera.",built-in applications,False,great,positive
+"The performance seems quite good, and built-in applications like iPhoto work great with my phone and camera.",iPhoto,False,great,positive
+I did swap out the hard drive for a Samsung 830 SSD which I highly recommend.,hard drive,True,,neutral
+I did swap out the hard drive for a Samsung 830 SSD which I highly recommend.,Samsung 830 SSD,False,recommend,positive
+Starts up in a hurry and everything is ready to go.,Starts up,True,,positive
+"Yes, that's a good thing, but it's made from aluminum that scratches easily.",aluminum,False,scratches easily,negative
+Quick and has built in virus control.,built in virus control,True,,positive
+Took a long time trying to decide between one with retina display and one without.,retina display,True,,neutral
+I was also informed that the components of the Mac Book were dirty.,components,False,dirty,negative
+"the hardware problems have been so bad, i can't wait till it completely dies in 3 years, TOPS!",hardware,False,bad,negative
+It's so nice that the battery last so long and that this machine has the snow lion!,battery,False,nice long,positive
+It's so nice that the battery last so long and that this machine has the snow lion!,snow lion,True,,positive
+HOWEVER I chose two day shipping and it took over a week to arrive.,shipping,True,,negative
+"it's exactly what i wanted, and it has all the new features and whatnot.",features,False,wanted new,positive
+Can you buy any laptop that matches the quality of a MacBook?,quality,True,,positive
+"It feels cheap, the keyboard is not very sensitive.",keyboard,False,cheap not very sensitive,negative
+"Though please note that sometimes it crashes, and the sound quality isnt superb.",sound quality,False,isnt superb,negative
+It is very easy to navigate even for a novice.,navigate,False,easy,positive
+"Does everything I need it to, has a wonderful battery life and I couldn't be happier.",battery life,False,wonderful,positive
+Great Performance and Quality.,Performance,False,Great,positive
+Great Performance and Quality.,Quality,False,Great,positive
+"I used windows XP, windows Vista, and Windows 7 extensively.",windows XP,True,,neutral
+"I used windows XP, windows Vista, and Windows 7 extensively.",windows Vista,True,,neutral
+"I used windows XP, windows Vista, and Windows 7 extensively.",Windows 7,True,,neutral
+I did add a SSD drive and memory,SSD drive,True,,neutral
+I did add a SSD drive and memory,memory,True,,neutral
+On start up it asks endless questions just so itune can sell you more of their products.,start up,True,,negative
+On start up it asks endless questions just so itune can sell you more of their products.,itune,True,,negative
+I Have been a Pc user for a very long time now but I will get used to this new OS.,OS,True,,neutral
+"One more thing, this mac does NOT come with restore disks and I am not sure if you can make them direct from the mac like you can with newer PC's, also the charging cables are made of the same cheap material as the iPhone/iPod touch cables.",restore disks,True,,negative
+"One more thing, this mac does NOT come with restore disks and I am not sure if you can make them direct from the mac like you can with newer PC's, also the charging cables are made of the same cheap material as the iPhone/iPod touch cables.",charging cables,True,,negative
+"One more thing, this mac does NOT come with restore disks and I am not sure if you can make them direct from the mac like you can with newer PC's, also the charging cables are made of the same cheap material as the iPhone/iPod touch cables.",material,False,cheap,negative
+I bought it to my son who uses it for graphic design.,graphic design,True,,neutral
+I never tried any external mics with that iMac.,external mics,True,,neutral
+The new os is great on my macbook pro!,os,False,great,positive
+"I have experienced no problems, works as anticipated.",works,False,as anticipated,positive
+System is running great.,System,False,great,positive
+Easy to customize setting and even create your own bookmarks.,customize setting,False,Easy,positive
+Easy to customize setting and even create your own bookmarks.,create your own bookmarks,False,Easy,positive
+"The MAC Mini, wireless keyboard / mouse and a HDMI cable is all I need to get some real work done.",wireless keyboard / mouse,True,,neutral
+"The MAC Mini, wireless keyboard / mouse and a HDMI cable is all I need to get some real work done.",HDMI cable,True,,neutral
+"it has all the features that we expected and the price was good, working well so far.",features,True,,positive
+"it has all the features that we expected and the price was good, working well so far.",price,False,good,positive
+"it has all the features that we expected and the price was good, working well so far.",working,False,well,positive
+"I work as a designer and coder and I needed a new buddy to work with, not gaming.",gaming,True,,neutral
+The new operating system makes this computer into a super iPad.,operating system,False,new,positive
+Easy to set up and go!,set up,False,Easy,positive
+I can't believe how quiet the hard drive is and how quick this thing boots up.,hard drive,False,quiet,positive
+I can't believe how quiet the hard drive is and how quick this thing boots up.,boots up,False,quick,positive
+The only issue came when I tried scanning to the mac.,scanning,True,,negative
+I think this is about as good as it gets at anything close to this price point.,price point,True,,neutral
+It's just what we were looking for and it works great.,works,False,great,positive
+It's so quick and responsive that it makes working/surfing on a computer so much more pleasurable!,working,False,pleasurable,positive
+It's so quick and responsive that it makes working/surfing on a computer so much more pleasurable!,surfing,False,pleasurable,positive
+"It works fine, and all the software seems to run pretty well.",works,False,fine,positive
+"It works fine, and all the software seems to run pretty well.",software,False,well,positive
+"I'm using this computer for word processing, web browsing, some gaming, and I'm learning programming.",word processing,True,,neutral
+"I'm using this computer for word processing, web browsing, some gaming, and I'm learning programming.",web browsing,True,,neutral
+"I'm using this computer for word processing, web browsing, some gaming, and I'm learning programming.",gaming,True,,neutral
+"I'm using this computer for word processing, web browsing, some gaming, and I'm learning programming.",programming,True,,neutral
+"My wife was so excited to open the box, but quickly came to see that it did not function as it should.",function,True,,negative
+"I wanted a computer that was quite, fast, and that had overall great performance.",performance,False,great,neutral
+"Apple ""Help"" is a mixed bag.","Apple ""Help""",True,,negative
+It suddenly can not work.,work,True,,negative
+"Harddrive was in poor condition, had to replace it.",Harddrive,False,poor,negative
+The on/off switch is a bit obscure in the rear corner.,on/off switch,False,obscure,negative
+My only complaint is the total lack of instructions that come with the mac mini.,instructions,False,lack,negative
+"The only task that this computer would not be good enough for would be gaming, otherwise the integrated Intel 4000 graphics work well for other tasks.",gaming,False,not be good,negative
+"I use it mostly for content creation (Audio, video, photo editing) and its reliable.",content creation,True,,positive
+"I use it mostly for content creation (Audio, video, photo editing) and its reliable.",Audio,False,reliable,positive
+"I use it mostly for content creation (Audio, video, photo editing) and its reliable.",video,False,reliable,positive
+"I use it mostly for content creation (Audio, video, photo editing) and its reliable.",photo editing,False,reliable,positive
+Screen is bright and gorgeous.,Screen,False,bright gorgeous,positive
+"The only solution is to turn the brightness down, etc.",brightness,True,,neutral
+If you want more information on macs I suggest going to apple.com and heading towards the macbook page for more information on the applications.,applications,True,,neutral
+"It is robust, with a friendly use as all Apple products.",use,False,friendly,positive
+It is fast and easy to use.,use,False,easy,positive
+And the fact that it comes with an i5 processor definitely speeds things up,i5 processor,False,speeds things,positive
+I have been PC for years but this computer is intuitive and its built in features are a great help,built in features,False,great,positive
+"Nice screen, keyboard works great!",screen,False,Nice,positive
+"Nice screen, keyboard works great!",keyboard,False,great,positive
+I was amazed at how fast the delivery was.,delivery,False,amazed fast,positive
+I've installed to it additional SSD and 16Gb RAM.,SSD,True,,neutral
+I've installed to it additional SSD and 16Gb RAM.,16Gb RAM,True,,neutral
+The memory was gone and it was not able to be used.,memory,False,gone not able to be used,negative
+It works great and I am so happy I bought it.,works,False,great,positive
+"I like the design and ease of use with the keyboard, plenty of ports.",design,False,like,positive
+"I like the design and ease of use with the keyboard, plenty of ports.",keyboard,False,like ease of use,positive
+"I like the design and ease of use with the keyboard, plenty of ports.",ports,False,plenty,positive
+it definitely beats my old mac and the service was great.,service,False,great,positive
+Web browsing is very quick with Safari browser.,Web browsing,False,quick,positive
+Web browsing is very quick with Safari browser.,Safari browser,False,quick,positive
+I like the lighted screen at night.,lighted screen,False,like,positive
+It is really easy to use and it is quick to start up.,use,False,easy,positive
+It is really easy to use and it is quick to start up.,start up,False,quick,positive
+I've lived with the crashes and slow operation and restarts.,operation,False,slow,negative
+USB3 Peripherals are noticably less expensive than the ThunderBolt ones.,USB3 Peripherals,False,less expensive,positive
+USB3 Peripherals are noticably less expensive than the ThunderBolt ones.,ThunderBolt,True,,negative
+And mine had broke but I sent it in under warranty-no problems.,warranty,True,,positive
+"It's fast, light, and is perfect for media editing, which is mostly why I bought it in the first place.",media editing,False,perfect,positive
+"The battery lasts as advertised (give or take 15-20 minutes), and the entire user experience is very elegant.",battery,True,,positive
+"The battery lasts as advertised (give or take 15-20 minutes), and the entire user experience is very elegant.",user experience,False,elegant,positive
+Thanks for the fast shipment and great price.,shipment,False,fast,positive
+Thanks for the fast shipment and great price.,price,False,great,positive
+"!Excelent performance, usability, presentation and time response.",performance,False,Excellent,positive
+"!Excelent performance, usability, presentation and time response.",usability,False,Excellent,positive
+"!Excelent performance, usability, presentation and time response.",presentation,False,Excellent,positive
+"!Excelent performance, usability, presentation and time response.",time response,False,Excellent,positive
+The smaller size was a bonus because of space restrictions.,size,False,smaller bonus,positive
+I blame the Mac OS.,Mac OS,False,blame,negative
+"In fact I still use manyLegacy programs (Appleworks, FileMaker Pro, Quicken, Photoshop etc)!",Legacy programs,True,,neutral
+"In fact I still use manyLegacy programs (Appleworks, FileMaker Pro, Quicken, Photoshop etc)!",Appleworks,True,,neutral
+"In fact I still use manyLegacy programs (Appleworks, FileMaker Pro, Quicken, Photoshop etc)!",FileMaker Pro,True,,neutral
+"In fact I still use manyLegacy programs (Appleworks, FileMaker Pro, Quicken, Photoshop etc)!",Quicken,True,,neutral
+"In fact I still use manyLegacy programs (Appleworks, FileMaker Pro, Quicken, Photoshop etc)!",Photoshop,True,,neutral
+I like the operating system.,operating system,False,like,positive
+I love the form factor.,form factor,False,love,positive
+It's fast at loading the internet.,loading the internet,False,fast,positive
+So much faster and sleeker looking.,looking,False,faster sleeker,positive
+"Unfortunately, it runs XP and Microsoft is dropping support next April.",XP,False,Unfortunately,neutral
+"Unfortunately, it runs XP and Microsoft is dropping support next April.",support,False,Unfortunately dropping,negative
+"First off, I really do like my MBP... once used to the OS it is pretty easy to get around, and the overall build is great... eg the keyboard is one of the best to type on.",OS,False,like easy,positive
+"First off, I really do like my MBP... once used to the OS it is pretty easy to get around, and the overall build is great... eg the keyboard is one of the best to type on.",overall build,False,great,positive
+"First off, I really do like my MBP... once used to the OS it is pretty easy to get around, and the overall build is great... eg the keyboard is one of the best to type on.",keyboard,False,best,positive
+It is made of such solid construction and since I have never had a Mac using my iPhone helped me get used to the system a bit.,construction,False,solid,positive
+It is made of such solid construction and since I have never had a Mac using my iPhone helped me get used to the system a bit.,system,True,,neutral
+Very nice unibody construction.,unibody construction,False,nice,positive
+"This Macbook Pro is fast, powerful, and runs super quiet and cool.",runs,False,quiet cool,positive
+It's ok but doesn't have a disk drive which I didn't know until after I bought it.,disk drive,False,does n't have,neutral
+"There is no HDMI receptacle, nor is there an SD card slot located anywhere on the device.",HDMI receptacle,False,no,neutral
+"There is no HDMI receptacle, nor is there an SD card slot located anywhere on the device.",SD card slot,False,nor,neutral
+It came in brand new and works perfectly.,works,False,perfectly,positive
+"It shouldn't happen like that, I don't have any design app open or anything.",design app,False,do n't have,neutral
+MY TRACKPAD IS NOT WORKING.,TRACKPAD,False,NOT WORKING,negative
+"It looks and feels solid, with a flawless finish.",finish,False,flawless,positive
+"It looks and feels solid, with a flawless finish.",looks,False,solid,positive
+"It looks and feels solid, with a flawless finish.",feels,False,solid,positive
+Price was higher when purchased on MAC when compared to price showing on PC when I bought this product.,Price,False,higher,negative
+Price was higher when purchased on MAC when compared to price showing on PC when I bought this product.,price,False,higher,positive
+Then the system would many times not power down without a forced power-off.,system,False,not power down,negative
+Then the system would many times not power down without a forced power-off.,power down,False,not,negative
+The configuration is perfect for my needs.,configuration,False,perfect,positive
+and the speakers is the worst ever.,speakers,False,worst,negative
+"Its the best, its got the looks, super easy to use and love all you can do with the trackpad!..",looks,True,,positive
+"Its the best, its got the looks, super easy to use and love all you can do with the trackpad!..",use,False,easy,positive
+"Its the best, its got the looks, super easy to use and love all you can do with the trackpad!..",trackpad,False,love,positive
+Web surfuring is smooth and seamless.,Web surfuring,False,smooth seamless,positive
+I'm overall pleased with the interface and the portability of this product.,interface,False,pleased,positive
+I'm overall pleased with the interface and the portability of this product.,portability,False,pleased,positive
+"This item is a beautiful piece, it works well, it is easy to carry and handle.",works,False,well,positive
+"This item is a beautiful piece, it works well, it is easy to carry and handle.",carry,False,easy,positive
+"This item is a beautiful piece, it works well, it is easy to carry and handle.",handle,False,easy,positive
+"It was also suffering from hardware (keyboard) issues, relatively slow performance and shortening battery lifetime.",performance,False,slow,negative
+"It was also suffering from hardware (keyboard) issues, relatively slow performance and shortening battery lifetime.",battery lifetime,False,shortening,negative
+"It was also suffering from hardware (keyboard) issues, relatively slow performance and shortening battery lifetime.",hardware (keyboard),False,suffering issues,negative
+"Runs good and does the job, can't complain about that!",Runs,False,good,positive
+It's silent and has a very small footprint on my desk.,footprint,False,small,positive
+The exterior is absolutely gorgeous.,exterior,False,gorgeous,positive
+"It has a very high performance, just for what I needed for.",performance,False,high,positive
+Apple is aware of this issue and this is either old stock or a defective design involving the intel 4000 graphics chipset.,intel 4000 graphics chipset,False,defective,neutral
+Apple is aware of this issue and this is either old stock or a defective design involving the intel 4000 graphics chipset.,design,False,defective,neutral
+OSX Mountain Lion  soon to upgrade to Mavericks.,OSX Mountain Lion,True,,neutral
+OSX Mountain Lion  soon to upgrade to Mavericks.,Mavericks,True,,neutral
+"I just bought the new MacBook Pro, the 13"" model, and I can't believe Apple keeps making the same mistake with regard to USB ports.",USB ports,False,mistake,negative
+It wakes in less than a second when I open the lid.,lid,True,,neutral
+It wakes in less than a second when I open the lid.,wakes,True,,positive
+It is the perfect size and speed for me.,size,False,perfect,positive
+It is the perfect size and speed for me.,speed,False,perfect,positive
+THE CUSTOMER SERVICE IS TERRIFIC!!,CUSTOMER SERVICE,False,TERRIFIC,positive
+"My last laptop was a 17"" ASUS gaming machine, which performed admirably, but having since built my own desktop and really settling into the college life, I found myself wanting something smaller and less cumbersome, not to mention that the ASUS had been slowly developing problems ever since I bought it about 4 years ago.",performed,False,admirably,positive
+"However, it did not have any scratches, ZERO battery cycle count (pretty surprised), and all the hardware seemed to be working perfectly.",battery cycle count,False,ZERO surprised,positive
+"However, it did not have any scratches, ZERO battery cycle count (pretty surprised), and all the hardware seemed to be working perfectly.",hardware,False,perfectly,positive
+After fumbling around with the OS I started searching the internet for a fix and found a number of forums on fixing the issue.,OS,True,,negative
+And as for all the fancy finger swipes -- I just gave up and attached a mouse.,finger swipes,False,fancy,negative
+And as for all the fancy finger swipes -- I just gave up and attached a mouse.,mouse,True,,neutral
+"I needed a laptop with big storage, a nice screen and fast so I can photoshop without any problem.",storage,False,big,neutral
+"I needed a laptop with big storage, a nice screen and fast so I can photoshop without any problem.",screen,False,nice,neutral
+"I needed a laptop with big storage, a nice screen and fast so I can photoshop without any problem.",photoshop,True,,neutral
+I like coming back to Mac OS but this laptop is lacking in speaker quality compared to my $400  old HP laptop.,Mac OS,False,like,positive
+I like coming back to Mac OS but this laptop is lacking in speaker quality compared to my $400  old HP laptop.,speaker quality,False,lacking,negative
+Shipped very quickly and safely.,Shipped,False,quickly safely,positive
+The thunderbolt port is awesome!,thunderbolt port,False,awesome,positive
+The performance is definitely superior to any computer I've ever put my hands on.,performance,False,superior,positive
+It's great for streaming video and other entertainment uses.,streaming video,False,great,positive
+It's great for streaming video and other entertainment uses.,entertainment uses,False,great,positive
+I like the design and its features but there are somethings I think needs to be improved.,design,False,like,positive
+I like the design and its features but there are somethings I think needs to be improved.,features,False,needs to be improved,positive
+There were small problems with Mac office.,Mac office,False,problems,negative
+I understand I should call Apple Tech Support about any variables(which is my purpose of writing this con) as variables could be a bigger future problem.,Apple Tech Support,True,,neutral
+"I ordered my 2012 mac mini after being disappointed with spec of the new 27"" Imacs.",spec,False,disappointed,negative
+"It still works and it's extremely user friendly, so I would recommend it for new computer user and also for those who are just looking for a more efficient way to do things",works,True,,positive
+"Its fast, easy to use and it looks great.",use,False,easy,positive
+"Its fast, easy to use and it looks great.",looks,False,great,positive
+(but Office can be purchased) IF I ever need a laptop again I am for sure purchasing another Toshiba!!,Office,True,,neutral
+I haven't tried the one with retina display... Maybe in the future.,retina display,True,,neutral
+"Performance is much much better on the Pro, especially if you install an SSD on it.",Performance,False,better,positive
+"Performance is much much better on the Pro, especially if you install an SSD on it.",SSD,False,better,positive
+"Note, however, that any existing MagSafe accessories you have will not work with the MagSafe 2 connection.",MagSafe accessories,False,not work,neutral
+"Note, however, that any existing MagSafe accessories you have will not work with the MagSafe 2 connection.",MagSafe 2 connection,False,not work,negative
+"The only thing I dislike is the touchpad, alot of the times its unresponsive and does things I dont want it too, I would recommend using a mouse with it.",touchpad,False,dislike unresponsive,negative
+"The only thing I dislike is the touchpad, alot of the times its unresponsive and does things I dont want it too, I would recommend using a mouse with it.",mouse,False,recommend,neutral
+"The Mac mini is about 8x smaller than my old computer which is a huge bonus and runs very quiet, actually the fans aren't audible unlike my old pc",runs,False,quiet,positive
+"The Mac mini is about 8x smaller than my old computer which is a huge bonus and runs very quiet, actually the fans aren't audible unlike my old pc",fans,False,are n't audible,positive
+MAYBE The Mac OS improvement were not The product they Want to offer.,Mac OS,True,,negative
+I thought the transition would be difficult at best and would take some time to fully familiarize myself with the new Mac ecosystem.,Mac ecosystem,False,take some time,neutral
+It's absolutely wonderful and worth the price!,price,False,wonderful worth,positive
+I am please with the products ease of use; out of the box ready; appearance and functionality.,use,False,please ease,positive
+I am please with the products ease of use; out of the box ready; appearance and functionality.,appearance,False,please,positive
+I am please with the products ease of use; out of the box ready; appearance and functionality.,functionality,False,please,positive
+Perfect for all my graphic design classes I'm taking this year in college :-),graphic design,False,Perfect,positive
+I will not be using that slot again.,slot,False,not be using,negative
+"The OS is fast and fluid, everything is organized and it's just beautiful.",OS,False,fast fluid organized beautiful,positive
+They are simpler to use.,use,False,simpler,positive
+!so nice .. stable .. fast .. now i got my SSD !,SSD,False,nice stable fast,positive
+"Also, in using the built-in camera, my voice recording for my vlog sounds like the interplanetary transmissions in the ""Star Wars"" saga.",built-in camera,True,,neutral
+"Also, in using the built-in camera, my voice recording for my vlog sounds like the interplanetary transmissions in the ""Star Wars"" saga.",voice recording,True,,negative
+I love the quick start up.,start up,False,love,positive
+You just cannot beat the functionality of an Apple device.,functionality,False,can not beat,positive
+Yet my mac continues to function properly.,function,False,properly,positive
+Graphics are much improved.,Graphics,False,improved,positive
+"Here are the things that made me confident with my purchase:Build Quality - Seriously, you can't beat a unibody construction.",Build Quality,False,confident,positive
+"Here are the things that made me confident with my purchase:Build Quality - Seriously, you can't beat a unibody construction.",unibody construction,False,ca n't beat,positive
+It provides much more flexibility for connectivity.,flexibility for connectivity,False,more,positive
+"I want the portability of a tablet, without the limitations of a tablet and that's where this laptop comes into play.",portability,True,,positive
+Mac tutorials do help.,Mac tutorials,False,help,positive
+The technical support was not helpful as well.,technical support,False,not helpful,negative
+I got the new adapter and there was no change.,adapter,False,new no change,neutral
+so i called technical support.,technical support,True,,neutral
+Came with iPhoto and garage band already loaded.,iPhoto,True,,neutral
+Came with iPhoto and garage band already loaded.,garage band,True,,neutral
+"Logic board utterly fried, cried, and laid down and died.",Logic board,False,utterly fried cried laid down died,positive
+The sound was crappy even when you turn up the volume still the same results.,sound,False,crappy,negative
+The sound was crappy even when you turn up the volume still the same results.,volume,False,crappy,negative
+OSX Lion is a great performer..extremely fast and reliable.,OSX Lion,False,great fast reliable,positive
+"Having heard from friends and family about how reliable a Mac product is, I never expected to have an application crash within the first month, but I did.",application,False,crash,negative
+The Macbook pro's physical form is wonderful.,physical form,False,wonderful,positive
+The Mini's body hasn't changed since late 2010- and for a good reason.,body,False,has n't changed good,positive
+The unibody construction really does feel lot more solid than Apple's previous laptops.,unibody construction,False,solid,positive
+3D rendering slows it down considerably.,3D rendering,False,slows it down,negative
+Got this Mac Mini with OS X Mountain Lion for my wife.,OS X Mountain Lion,True,,neutral
+"fast, great screen, beautiful apps for a laptop;priced at 1100 on the apple website;amazon had it for 1098+ tax -  plus i had a 10% off coupon from amazon-cost me 998 plus tax- 1070- OTD!",screen,False,fast great,positive
+"fast, great screen, beautiful apps for a laptop;priced at 1100 on the apple website;amazon had it for 1098+ tax -  plus i had a 10% off coupon from amazon-cost me 998 plus tax- 1070- OTD!",apps,False,beautiful,positive
+"fast, great screen, beautiful apps for a laptop;priced at 1100 on the apple website;amazon had it for 1098+ tax -  plus i had a 10% off coupon from amazon-cost me 998 plus tax- 1070- OTD!",priced,True,,neutral
+"fast, great screen, beautiful apps for a laptop;priced at 1100 on the apple website;amazon had it for 1098+ tax -  plus i had a 10% off coupon from amazon-cost me 998 plus tax- 1070- OTD!",cost,True,,neutral
+12.44 seconds to boot.,boot,True,,neutral
+All the ports are much needed since this is my main computer.,ports,False,much needed,neutral
+"The Like New condition of the iMac MC309LL/A on Amazon is at $900+ level only, and it is a Quad-Core 2.5 GHz CPU (similar to the $799 Mini), with Radeon HD 6750M 512MB graphic card (this mini is integrated Intel 4000 card), and it even comes with wireless Apple Keyboard and Mouse, all put together in neat and nice package.",Quad-Core 2.5 GHz CPU,True,,neutral
+"The Like New condition of the iMac MC309LL/A on Amazon is at $900+ level only, and it is a Quad-Core 2.5 GHz CPU (similar to the $799 Mini), with Radeon HD 6750M 512MB graphic card (this mini is integrated Intel 4000 card), and it even comes with wireless Apple Keyboard and Mouse, all put together in neat and nice package.",Radeon HD 6750M 512MB graphic card,True,,neutral
+"The Like New condition of the iMac MC309LL/A on Amazon is at $900+ level only, and it is a Quad-Core 2.5 GHz CPU (similar to the $799 Mini), with Radeon HD 6750M 512MB graphic card (this mini is integrated Intel 4000 card), and it even comes with wireless Apple Keyboard and Mouse, all put together in neat and nice package.",integrated Intel 4000 card,True,,neutral
+"The Like New condition of the iMac MC309LL/A on Amazon is at $900+ level only, and it is a Quad-Core 2.5 GHz CPU (similar to the $799 Mini), with Radeon HD 6750M 512MB graphic card (this mini is integrated Intel 4000 card), and it even comes with wireless Apple Keyboard and Mouse, all put together in neat and nice package.",wireless Apple Keyboard and Mouse,True,,neutral
+"The Like New condition of the iMac MC309LL/A on Amazon is at $900+ level only, and it is a Quad-Core 2.5 GHz CPU (similar to the $799 Mini), with Radeon HD 6750M 512MB graphic card (this mini is integrated Intel 4000 card), and it even comes with wireless Apple Keyboard and Mouse, all put together in neat and nice package.",package,False,neat nice,positive
+Put a cover on it and is a little better but that is my only complaint.,cover,False,a little better complaint,neutral
+Within a few hours I was using the gestures unconsciously.,gestures,False,unconsciously,positive
+This mac does come with an extender cable and I'm using mine right now hoping the cable will stay nice for the many years I plan on using this mac.,extender cable,True,,neutral
+This mac does come with an extender cable and I'm using mine right now hoping the cable will stay nice for the many years I plan on using this mac.,cable,False,nice,positive
+The 2.9ghz dual-core i7 chip really out does itself.,2.9ghz dual-core i7 chip,False,really,positive
+It is pretty snappy and starts up in about 30 seconds which is good enough for me.,starts up,False,snappy good,positive
+Not sure on Windows 8.,Windows 8,False,Not sure,neutral
+My one complaint is that there was no internal CD drive.,internal CD drive,False,complaint no,negative
+This newer netbook has no hard drive or network lights.,hard drive,False,no,neutral
+This newer netbook has no hard drive or network lights.,network lights,False,no,neutral
+"I was having a though time deciding between the 13"" MacBook Air or the MacBook Pro 13"" (Both baseline models, priced at 1,200 $ retail)",priced,True,,neutral
+Not too expense and has enough storage for most users and many ports.,storage,False,enough,positive
+Not too expense and has enough storage for most users and many ports.,ports,False,enough,positive
+The audio volume is quite low and virtually unusable in a room with any background activity.,audio volume,False,low unusable,negative
+It is lightweight and the perfect size to carry to class.,size,False,perfect,positive
+I was given a demonstration of Windows 8.,Windows 8,True,,neutral
+The MBP is beautiful has many wonderful capabilities.,capabilities,False,wonderful,positive
+"I thought that it will be fine, if i do some settings.",settings,False,fine,neutral
+Runs very smoothly.,Runs,False,smoothly,positive
+Boot-up slowed significantly after all Windows updates were installed.,Boot-up,False,slowed,negative
+Boot-up slowed significantly after all Windows updates were installed.,Windows updates,False,slowed,negative
+More likely it will require replacing the logic board once they admit they have a problem and come up with a solution.,logic board,True,,negative
+"It was important that it was powerful enough to do all of the tasks he needed on the internet, word processing, graphic design and gaming.",internet,False,powerful,positive
+"It was important that it was powerful enough to do all of the tasks he needed on the internet, word processing, graphic design and gaming.",word processing,False,powerful,positive
+"It was important that it was powerful enough to do all of the tasks he needed on the internet, word processing, graphic design and gaming.",graphic design,False,powerful,positive
+"It was important that it was powerful enough to do all of the tasks he needed on the internet, word processing, graphic design and gaming.",gaming,False,powerful,positive
+"I like the Mini Mac it was easy to setup and install, but I am learning as I go and could use a tutorial to learn how to use some of the features I was use to on the PC especially the right mouse click menu.",setup,False,like easy,positive
+"I like the Mini Mac it was easy to setup and install, but I am learning as I go and could use a tutorial to learn how to use some of the features I was use to on the PC especially the right mouse click menu.",install,False,like easy,positive
+"I like the Mini Mac it was easy to setup and install, but I am learning as I go and could use a tutorial to learn how to use some of the features I was use to on the PC especially the right mouse click menu.",tutorial,True,,neutral
+"I like the Mini Mac it was easy to setup and install, but I am learning as I go and could use a tutorial to learn how to use some of the features I was use to on the PC especially the right mouse click menu.",features,True,,neutral
+"I like the Mini Mac it was easy to setup and install, but I am learning as I go and could use a tutorial to learn how to use some of the features I was use to on the PC especially the right mouse click menu.",right mouse click menu,True,,neutral
+Runs real quick.,Runs,False,quick,positive
+Buy the separate RAM memory and you will have a rocket!,RAM memory,True,,positive
+"Since the machine's slim profile is critical to me, that was a problem.",profile,False,slim critical,negative
+"WiFi capability, disk drive and multiple USB ports to connect scale and printers was all that was required.",disk drive,False,required,positive
+"WiFi capability, disk drive and multiple USB ports to connect scale and printers was all that was required.",USB ports,False,required,positive
+"WiFi capability, disk drive and multiple USB ports to connect scale and printers was all that was required.",WiFi capability,False,required,positive
+"The SD card reader is slightly recessed and upside down (the nail slot on the card cannot be accessed), if this was a self ejecting slot this would not be an issue, but its not.",SD card reader,False,recessed upside down,negative
+"The SD card reader is slightly recessed and upside down (the nail slot on the card cannot be accessed), if this was a self ejecting slot this would not be an issue, but its not.",nail slot on the card,False,can not be accessed,negative
+"The SD card reader is slightly recessed and upside down (the nail slot on the card cannot be accessed), if this was a self ejecting slot this would not be an issue, but its not.",slot,False,issue,negative
+"Soft touch, anodized aluminum with laser cut precision and no flaws.",touch,False,Soft,positive
+"Soft touch, anodized aluminum with laser cut precision and no flaws.",anodized aluminum,False,precision no flaws,positive
+"Simple details, crafted aluminium and real glass make this laptop blow away the other plastic ridden, bulky sticker filled laptops.",aluminium,False,crafted,positive
+"Simple details, crafted aluminium and real glass make this laptop blow away the other plastic ridden, bulky sticker filled laptops.",glass,False,blow away,positive
+First of all yes this is a mac and it has that nice brushed aluminum .,aluminum,False,nice,positive
+"After all was said and done, I essentially used that $450 savings to buy 16GB of RAM, TWO Seagate Momentus XT hybrid drives and an OWC upgrade kit to install the second hard drive.",16GB of RAM,True,,neutral
+"After all was said and done, I essentially used that $450 savings to buy 16GB of RAM, TWO Seagate Momentus XT hybrid drives and an OWC upgrade kit to install the second hard drive.",Seagate Momentus XT hybrid drives,True,,neutral
+"After all was said and done, I essentially used that $450 savings to buy 16GB of RAM, TWO Seagate Momentus XT hybrid drives and an OWC upgrade kit to install the second hard drive.",OWC upgrade kit,True,,neutral
+"After all was said and done, I essentially used that $450 savings to buy 16GB of RAM, TWO Seagate Momentus XT hybrid drives and an OWC upgrade kit to install the second hard drive.",hard drive,True,,neutral
+"The Dell Inspiron is fast and has a number pad on the keyboard, which I miss on my Apple laptops.",number pad on the keyboard,True,,positive
+I was concerned that the downgrade to the regular hard drive would make it unacceptably slow but I need not have worried - this machine is the fastest I have ever owned...,regular hard drive,True,,positive
+This one still has the CD slot.,CD slot,True,,neutral
+No HDMI port.,HDMI port,False,No,neutral
+I had to install Mountain Lion and it took a good two hours.,install Mountain Lion,True,,negative
+Customization on mac is impossible.,Customization,False,impossible,negative
+I am replacing the HD with a Micron SSD soon.,HD,True,,neutral
+I am replacing the HD with a Micron SSD soon.,Micron SSD,True,,neutral
+Plus two finger clicking as a replacement for the right click button is surprisingly intuitive.,two finger clicking,False,surprisingly,positive
+Plus two finger clicking as a replacement for the right click button is surprisingly intuitive.,right click button,False,intuitive,neutral
+The SuperDrive is quiet.,SuperDrive,False,quiet,positive
+The power plug has to be connected to the power adaptor to charge the battery but won't stay connected.,power plug,True,,negative
+The power plug has to be connected to the power adaptor to charge the battery but won't stay connected.,power adaptor,True,,neutral
+The power plug has to be connected to the power adaptor to charge the battery but won't stay connected.,battery,True,,neutral
+"The battery was completely dead, in fact it had grown about a quarter inch thick lump on the underside.",battery,False,dead,negative
+if yo like practicality this is the laptop for you.,practicality,False,like,positive
+The OS is great.,OS,False,great,positive
+I tried several monitors and several HDMI cables and this was the case each time.,monitors,True,,neutral
+I tried several monitors and several HDMI cables and this was the case each time.,HDMI cables,True,,neutral
+"CONS: Price is a bit ridiculous, kinda heavy.",Price,False,ridiculous heavy,negative
+The troubleshooting said it was the AC adaptor so we ordered a new one.,AC adaptor,True,,neutral
+Fan only comes on when you are playing a game.,Fan,True,,neutral
+Fan only comes on when you are playing a game.,playing a game,True,,neutral
+"Which it did not have, only 3 USB 2 ports.",USB 2 ports,False,not have,neutral
+No startup disk was not included but that may be my fault.,startup disk,False,No not included fault,neutral
+"There is no ""tools"" menu.","""tools"" menu",True,,neutral
+It is very fast and has everything that I need except for a word program.,word program,False,except for,negative
+Needs a CD/DVD drive and a bigger power switch.,CD/DVD drive,True,,neutral
+Needs a CD/DVD drive and a bigger power switch.,power switch,False,bigger,negative
+My laptop with Windows 7 crashed and I did not want Windows 8.,Windows 7,False,crashed,negative
+My laptop with Windows 7 crashed and I did not want Windows 8.,Windows 8,False,not want,negative
+Easy to install also small to leave anywhere at your bedroom also very easy to configure for ADSl cable or wifi.,install,False,Easy,positive
+Easy to install also small to leave anywhere at your bedroom also very easy to configure for ADSl cable or wifi.,configure for ADSl cable or wifi,False,easy,positive
+Nice packing.,packing,False,Nice,positive
+"I switched to this because I wanted something different, even though I miss windows.",windows,False,miss,positive
+"Apple no longer includes iDVD with the computer and furthermore, Apple doesn't even offer it anymore!",iDVD,False,no longer includes,negative
+"I also wanted Windows 7, which this one has.",Windows 7,False,wanted,positive
+"At first, I feel a little bit uncomfortable in using the Mac system.",Mac system,False,uncomfortable,negative
+I am used to computers with windows so I am having a little difficulty finding my way around.,windows,True,,neutral
+It just works out of the box and you have a lot of cool software included with the OS.,works,False,out of the box,positive
+It just works out of the box and you have a lot of cool software included with the OS.,software,False,cool,positive
+It just works out of the box and you have a lot of cool software included with the OS.,OS,False,cool,neutral
+its as advertised on here..... it works great and is not a waste of money!,works,False,great,positive
+Runs like a champ.....,Runs,True,,positive
+Premium price for the OS more than anything else.,price,False,Premium,positive
+Premium price for the OS more than anything else.,OS,False,Premium,neutral
+"I was a little concerned about the touch pad based on reviews, but I've found it fine to work with.",touch pad,False,concerned fine,positive
+"The sound as mentioned earlier isn't the best, but it can be solved with headphones.",headphones,True,,neutral
+"However, the experience was great since the OS does not become unstable and the application will simply shutdown and reopen.",OS,False,great not become unstable,positive
+"However, the experience was great since the OS does not become unstable and the application will simply shutdown and reopen.",application,True,,positive
+"If you ask me, for this price it should be included.",price,True,,negative
+The battery is not as shown in the product photos.,battery,False,not as shown,negative
+Shipping was quick and product described was the product sent and so much more...,Shipping,False,quick,positive
+the retina display display make pictures i took years ago jaw dropping.,retina display display,False,dropping,positive
+The Mac Mini is probably the simplest example of compact computing out there.,compact computing,False,simplest,positive
+"Instead, I'll focus more on the actual performance and feature set of the hardware itself so you can make an educated decision on which Mac to buy.",performance and feature set of the hardware,True,,neutral
+"Other ports include FireWire 800, Gigabit Ethernet, MagSafe port, Microphone jack.",ports,True,,neutral
+"Other ports include FireWire 800, Gigabit Ethernet, MagSafe port, Microphone jack.",FireWire 800,True,,neutral
+"Other ports include FireWire 800, Gigabit Ethernet, MagSafe port, Microphone jack.",Gigabit Ethernet,True,,neutral
+"Other ports include FireWire 800, Gigabit Ethernet, MagSafe port, Microphone jack.",MagSafe port,True,,neutral
+"Other ports include FireWire 800, Gigabit Ethernet, MagSafe port, Microphone jack.",Microphone jack,True,,neutral
+"Additionally, there is barely a ventilation system in the computer, and even the simple activity of watching videos let alone playing steam games causes the laptop to get very very hot, and in fact impossible to keep on lap.",ventilation system,False,barely hot,negative
+"Additionally, there is barely a ventilation system in the computer, and even the simple activity of watching videos let alone playing steam games causes the laptop to get very very hot, and in fact impossible to keep on lap.",watching videos,False,simple hot,neutral
+"Additionally, there is barely a ventilation system in the computer, and even the simple activity of watching videos let alone playing steam games causes the laptop to get very very hot, and in fact impossible to keep on lap.",playing steam games,False,hot,neutral
+"Chatting with Acer support, I was advised the problem was corrupted operating system files.",Acer support,True,,neutral
+"Chatting with Acer support, I was advised the problem was corrupted operating system files.",operating system files,False,corrupted,neutral
+It's been a couple weeks since the purchase and I'm struggle with finding the correct keys (but that was expected).,keys,False,struggle,neutral
+"Many people complain about the new OS, and it's urgent for Apple to fix it asap!",OS,False,complain,negative
+Now that I have upgraded to Lion I am much happier about MAC OS and have just bought an iMac for office.,Lion,False,upgraded,positive
+Now that I have upgraded to Lion I am much happier about MAC OS and have just bought an iMac for office.,MAC OS,False,happier,positive
+User upgradeable RAM and HDD.,RAM,False,upgradeable,positive
+User upgradeable RAM and HDD.,HDD,False,upgradeable,positive
+But I wanted the Pro for the CD/DVD player.,CD/DVD player,False,wanted,positive
+I was a little worry at first because I don't have a lot of experience with os.x and windows has always been second nature to me after many years of using windows.,os.x,False,worry,neutral
+I was a little worry at first because I don't have a lot of experience with os.x and windows has always been second nature to me after many years of using windows.,windows,True,,positive
+I was a little worry at first because I don't have a lot of experience with os.x and windows has always been second nature to me after many years of using windows.,windows,True,,neutral
+With the softwares supporting the use of other OS makes it much better.,OS,False,better,neutral
+With the softwares supporting the use of other OS makes it much better.,softwares,False,better,neutral
+"I then upgraded to Mac OS X 10.8 ""Mountain Lion"".","Mac OS X 10.8 ""Mountain Lion""",True,,neutral
+"I was considering buying the Air, but in reality, this one has a more powerful performance and seems much more convenient, even though it's about .20 inch thicker and 2 lbs heavier.",performance,False,powerful,positive
+"At home and the office it gets plugged into an external 24"" LCD screen, so built in screen size is not terribly important.",built in screen size,False,not terribly important,neutral
+"At home and the office it gets plugged into an external 24"" LCD screen, so built in screen size is not terribly important.","external 24"" LCD screen",True,,neutral
+Just beware no DVD slot so when I went to install software I had on CD I couldn't.,install software,True,,negative
+Just beware no DVD slot so when I went to install software I had on CD I couldn't.,DVD slot,False,no,neutral
+"I bought it to be able to dedicate a small, portable laptop to my writing and was surprised to learn that I needed to buy a word processing program to do so.",word processing program,True,,neutral
+"This version of MacBook Pro runs on a third-generation CPU (""Ivy Bridge""), not the latest fourth-generation Haswell CPU the 2013 version has.","third-generation CPU (""Ivy Bridge"")",True,,neutral
+"This version of MacBook Pro runs on a third-generation CPU (""Ivy Bridge""), not the latest fourth-generation Haswell CPU the 2013 version has.",fourth-generation Haswell CPU,True,,neutral
+No Cd Rom in the new version there's no way I'm spending that kind of money on something has less features than the older version.,Cd Rom,False,No,neutral
+No Cd Rom in the new version there's no way I'm spending that kind of money on something has less features than the older version.,features,False,less,negative
+the volume is really low to low for a laptopwas not expectin t volume to be so lowan i hate that about this computer,volume,False,low hate,negative
+the volume is really low to low for a laptopwas not expectin t volume to be so lowan i hate that about this computer,volume,False,low hate,negative
+and its not hard to accidentally bang it against something so i recommend getting a case to protect it.,case,False,recommend,neutral
+I got this at an amazing price from Amazon and it arrived just in time.,price,False,amazing,positive
+"Every time I log into the system after a few hours, there is this endlessly frustrating process that I have to go through.",log into the system,False,frustrating,negative
+"Put a SSD and use a 21"" LED screen, this set up is silky smooth!","21"" LED screen",True,,neutral
+"Put a SSD and use a 21"" LED screen, this set up is silky smooth!",SSD,True,,neutral
+"Put a SSD and use a 21"" LED screen, this set up is silky smooth!",set up,False,silky smooth,positive
+"The case is now slightly larger than the previous generation, but the lack of an external power supply justifies the small increase in size.",case,False,larger,negative
+"The case is now slightly larger than the previous generation, but the lack of an external power supply justifies the small increase in size.",external power supply,False,lack,neutral
+"I had to buy a wireless mouse to go with it, as I am old school and hate the pad, but knew that before I bought it, now it works great, need to get adjusted to the key board, as I am used to a bigger one and pounding.",wireless mouse,True,,neutral
+"I had to buy a wireless mouse to go with it, as I am old school and hate the pad, but knew that before I bought it, now it works great, need to get adjusted to the key board, as I am used to a bigger one and pounding.",pad,False,hate,negative
+"I had to buy a wireless mouse to go with it, as I am old school and hate the pad, but knew that before I bought it, now it works great, need to get adjusted to the key board, as I am used to a bigger one and pounding.",works,False,great,positive
+"I had to buy a wireless mouse to go with it, as I am old school and hate the pad, but knew that before I bought it, now it works great, need to get adjusted to the key board, as I am used to a bigger one and pounding.",key board,True,,neutral
+"When considering a Mac, look at the total cost of ownership and not just the initial price tag.",cost of ownership,True,,neutral
+"When considering a Mac, look at the total cost of ownership and not just the initial price tag.",price tag,True,,neutral
+"Has all the other features I wanted including a VGA port, HDMI, ethernet and 3 USB ports.",features,False,wanted,positive
+"Has all the other features I wanted including a VGA port, HDMI, ethernet and 3 USB ports.",VGA port,False,wanted,neutral
+"Has all the other features I wanted including a VGA port, HDMI, ethernet and 3 USB ports.",HDMI,False,wanted,neutral
+"Has all the other features I wanted including a VGA port, HDMI, ethernet and 3 USB ports.",ethernet,False,wanted,neutral
+"Has all the other features I wanted including a VGA port, HDMI, ethernet and 3 USB ports.",USB ports,False,wanted,neutral
+The only thing I dislike about this laptop are the rubber pads found on the bottom of the computer for grip.,rubber pads,False,dislike,negative
+It's a decent computer for the price and hopefully it will last a long time.,price,False,decent,neutral
+The nicest  part is the low heat output and ultra quiet operation.,heat output,False,nicest low,positive
+The nicest  part is the low heat output and ultra quiet operation.,operation,False,nicest quiet,positive
+I will upgrade the ram myself (because with this model you can you can do it) later on.,upgrade the ram,True,,positive
+The price is 200 dollars down.,price,True,,positive
+"this Mac Mini does not have a built-in mic, and it would seem that its Mac OS 10.9 does not handle external microphones properly.",built-in mic,False,not have,neutral
+"this Mac Mini does not have a built-in mic, and it would seem that its Mac OS 10.9 does not handle external microphones properly.",Mac OS 10.9,False,not handle,negative
+"this Mac Mini does not have a built-in mic, and it would seem that its Mac OS 10.9 does not handle external microphones properly.",external microphones,True,,neutral
+A lot of features and shortcuts on the MBP that I was never exposed to on a normal PC.,features,False,lot of,neutral
+A lot of features and shortcuts on the MBP that I was never exposed to on a normal PC.,shortcuts,False,lot of,neutral
+Wasn't sure if I was going to like it much less love it so I went to a local best buy and played around with the IOS system on a Mac Pro and it was totally unique and different.,IOS system,False,unique different,positive
+air has higher resolution but the fonts are small.,resolution,False,higher,positive
+air has higher resolution but the fonts are small.,fonts,False,small,negative
+"working with Mac is so much easier, so many cool features.",working,False,easier,positive
+"working with Mac is so much easier, so many cool features.",features,False,cool,positive
+I like the brightness and adjustments.,brightness,False,like,positive
+I like the brightness and adjustments.,adjustments,False,like,positive
+I only wish this mac had a CD/DVD player built in.,CD/DVD player,False,wish,neutral
+The only thing I miss is that my old Alienware laptop had backlit keys.,backlit keys,False,miss,negative
+"The only thing I miss are the ""Home/End"" type keys and other things that I grew accustomed to after so long.","""Home/End"" type keys",True,,neutral
+"So happy with this purchase, I just wish it came with Microsoft Word.",Microsoft Word,False,wish,neutral
+It has enough memory and speed to run my business with all the flexibility that comes with a laptop.,memory,False,enough,positive
+It has enough memory and speed to run my business with all the flexibility that comes with a laptop.,speed,False,enough,positive
+It has enough memory and speed to run my business with all the flexibility that comes with a laptop.,flexibility,True,,positive
+"The speed, the simplicity, the design.. it is lightyears ahead of any PC I have ever owned.",speed,True,,positive
+"The speed, the simplicity, the design.. it is lightyears ahead of any PC I have ever owned.",simplicity,True,,positive
+"The speed, the simplicity, the design.. it is lightyears ahead of any PC I have ever owned.",design,True,,positive
+"The battery life is excellent, the display is excellent, and downloading apps is a  breeze.",battery life,False,excellent,positive
+"The battery life is excellent, the display is excellent, and downloading apps is a  breeze.",display,False,excellent,positive
+"The battery life is excellent, the display is excellent, and downloading apps is a  breeze.",downloading apps,False,breeze,positive
+"The screen, the software and the smoothness of the operating system.",screen,True,,positive
+"The screen, the software and the smoothness of the operating system.",software,True,,positive
+"The screen, the software and the smoothness of the operating system.",operating system,False,smoothness,positive
+i have dropped mine a couple times with only a slim plastic case covering it.,slim plastic case,True,,neutral
+I also made a recovery USB stick.,recovery USB stick,True,,neutral
+"But with this laptop, the bass is very weak and the sound comes out sounding tinny.",bass,False,weak,negative
+"But with this laptop, the bass is very weak and the sound comes out sounding tinny.",sound,False,tinny,negative
+"The built quality is really good, I was so Happy and excited about this Product.",built quality,False,good Happy excited,positive
+I am loving the fast performance also.,performance,False,loving fast,positive
+"Further, this Mac Mini has a sloppy Bluetooth interface (courtesy of the Mac OS) and the range is poor.",Bluetooth interface,False,sloppy,negative
+"Further, this Mac Mini has a sloppy Bluetooth interface (courtesy of the Mac OS) and the range is poor.",Mac OS,False,courtesy,negative
+"Further, this Mac Mini has a sloppy Bluetooth interface (courtesy of the Mac OS) and the range is poor.",range,False,poor,negative
+If you start on the far right side and scroll to your left the start menu will automatically come up.,start menu,True,,neutral
+My only gripe would be the need to add more RAM.,RAM,False,gripe,negative
+Fine if you have a touch screen.,touch screen,False,Fine,neutral
+"As far as user type - I dabble in everything from games (WoW) to Photoshop, but nothing professionally.",games,True,,neutral
+"As far as user type - I dabble in everything from games (WoW) to Photoshop, but nothing professionally.",Photoshop,True,,neutral
+"I re-seated the ""WLAN"" card inside and re-installed the LAN device drivers.","""WLAN"" card",True,,neutral
+"I re-seated the ""WLAN"" card inside and re-installed the LAN device drivers.",LAN device drivers,True,,neutral
+"This by far beats any computer out on the market today built well, battery life AMAZING.",built,False,well,positive
+"This by far beats any computer out on the market today built well, battery life AMAZING.",battery life,False,AMAZING,positive
+"The OS is easy, and offers all kinds of surprises.",OS,False,easy surprises,positive
+I had to get Apple Customer Support to correct the problem.,Apple Customer Support,True,,neutral
+A veryimportant feature is Firewire 800 which in my experience works better then USB3 (in PC enabled with USB3)I was not originally sold on the MAC OS I felt it was inferior in many ways To Windows 7.,Firewire 800,False,veryimportant better,positive
+A veryimportant feature is Firewire 800 which in my experience works better then USB3 (in PC enabled with USB3)I was not originally sold on the MAC OS I felt it was inferior in many ways To Windows 7.,USB3,True,,negative
+A veryimportant feature is Firewire 800 which in my experience works better then USB3 (in PC enabled with USB3)I was not originally sold on the MAC OS I felt it was inferior in many ways To Windows 7.,USB3,True,,neutral
+A veryimportant feature is Firewire 800 which in my experience works better then USB3 (in PC enabled with USB3)I was not originally sold on the MAC OS I felt it was inferior in many ways To Windows 7.,MAC OS,False,inferior,negative
+A veryimportant feature is Firewire 800 which in my experience works better then USB3 (in PC enabled with USB3)I was not originally sold on the MAC OS I felt it was inferior in many ways To Windows 7.,Windows 7,True,,positive
+"I like iTunes, the apparent security, the Mini form factor, all the nice graphics stuff.",iTunes,False,like,positive
+"I like iTunes, the apparent security, the Mini form factor, all the nice graphics stuff.",security,False,apparent,positive
+"I like iTunes, the apparent security, the Mini form factor, all the nice graphics stuff.",Mini form factor,True,,positive
+"I like iTunes, the apparent security, the Mini form factor, all the nice graphics stuff.",graphics stuff,False,nice,positive
+The first time I used the card reader it took half an hour and a pair of tweezers to remove the card.,card reader,True,,negative
+The first time I used the card reader it took half an hour and a pair of tweezers to remove the card.,remove the card,True,,negative
+"After replacing the spinning hard disk with an ssd drive, my mac is just flying.",spinning hard disk,True,,neutral
+"After replacing the spinning hard disk with an ssd drive, my mac is just flying.",ssd drive,False,flying,positive
+I know some people complained about HDMI issues but they released a firmware patch to address that issue.,HDMI,False,complained,neutral
+I know some people complained about HDMI issues but they released a firmware patch to address that issue.,firmware patch,True,,neutral
+With the needs of a professional photographer I generally need to keep up with the best specs.,specs,False,best,neutral
+packing and everything was perfect,packing,True,,positive
+I called Toshiba where I gave them the serial number and they informed me that they were having issues with the mother boards.,mother boards,False,issues,neutral
+"I seem to be having repeat problems as the Mother Board in this one is diagnosed as faulty, related to the graphics card.",Mother Board,False,faulty,negative
+"I seem to be having repeat problems as the Mother Board in this one is diagnosed as faulty, related to the graphics card.",graphics card,False,faulty,negative
+It also comes with 4G of RAM but if you're like me you want to max that out so I immediately put 8G of RAM in her and I've never used a computer that performs better.,4G of RAM,True,,neutral
+It also comes with 4G of RAM but if you're like me you want to max that out so I immediately put 8G of RAM in her and I've never used a computer that performs better.,8G of RAM,True,,neutral
+It also comes with 4G of RAM but if you're like me you want to max that out so I immediately put 8G of RAM in her and I've never used a computer that performs better.,performs,False,better,positive
+This computer is also awesome for my sons virtual home schooling.,virtual home schooling,False,awesome,positive
+Cost is more as compared to other brands.,Cost,False,more,negative
+also...- excellent operating system- size and weight for optimal mobility- excellent durability of the battery- the functions provided by the trackpad is unmatched by any other brand-,operating system,False,excellent,positive
+also...- excellent operating system- size and weight for optimal mobility- excellent durability of the battery- the functions provided by the trackpad is unmatched by any other brand-,size,False,excellent,positive
+also...- excellent operating system- size and weight for optimal mobility- excellent durability of the battery- the functions provided by the trackpad is unmatched by any other brand-,weight,False,excellent,positive
+also...- excellent operating system- size and weight for optimal mobility- excellent durability of the battery- the functions provided by the trackpad is unmatched by any other brand-,mobility,False,optimal,positive
+also...- excellent operating system- size and weight for optimal mobility- excellent durability of the battery- the functions provided by the trackpad is unmatched by any other brand-,durability of the battery,False,excellent,positive
+also...- excellent operating system- size and weight for optimal mobility- excellent durability of the battery- the functions provided by the trackpad is unmatched by any other brand-,functions provided by the trackpad,False,unmatched,positive
+This hardware seems to be better than the iMac in that it isn't $1400 and smaller.,hardware,False,better,positive
+I've had it for about 2 months now and found no issues with software or updates.,software,False,no issues,neutral
+I've had it for about 2 months now and found no issues with software or updates.,updates,False,no issues,neutral
+the latest version does not have a disc drive.,disc drive,False,not have,neutral
+Screen - although some people might complain about low res which I think is ridiculous.,Screen,False,complain ridiculous,positive
+Screen - although some people might complain about low res which I think is ridiculous.,res,False,low ridiculous,positive

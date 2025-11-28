@@ -1,0 +1,9 @@
+negative_examples
+"Sentence:I like those programs better than Office and you can save your files to be completely compatible with the Office programs as well. What is the sentiment polarity of the aspect Office programs?
+Prediction:positive
+Correct answer:neutral
+Comment:The comparison to ""better"" is made to ""those programs"", not ""Office programs"", implying a neutral sentiment towards Office programs."
+"Sentence:This is likely due to poor grounding and isolation between the components, and I'm hoping that it can be fixed with a ground loop isolator, but I still expected better product quality for this price range. What is the sentiment polarity of the aspect price range?
+Prediction:neutral
+Correct answer:negative
+Comment:The sentiment towards ""price range"" is negative because the speaker expresses disappointment with the product quality despite its price, implying that the quality is not commensurate with the cost."

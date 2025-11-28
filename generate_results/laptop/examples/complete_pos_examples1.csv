@@ -1,0 +1,9 @@
+positive_examples
+"Sentence:It pretty much does everything we could ever need, and looks great to boot. What is the sentiment polarity of the aspect boot?
+Prediction:positive
+Correct answer:positive
+Comment:The adjective ""great"" explicitly expresses a positive sentiment towards the aspect ""boot"".You are right, keep it up!"
+"Sentence:I have in the past gotten superfine sandpaper and ""fixed"" the edges by rounding them off. What is the sentiment polarity of the aspect edges?
+Prediction:negative
+Correct answer:negative
+Comment:The use of ""fixed"" with quotes implies that the edges were not properly fixed, and ""rounding them off"" suggests a makeshift solution, conveying a negative sentiment towards the aspect ""edges"".You are right, keep it up!"

@@ -1,0 +1,457 @@
+,wrong_label,sentence,aspect,label,positive,negative,neutral,implicit,disagreement,entropy,flag
+0,correct,"Reason why? It's because when you buy it, you know first thing that you will not lose any value for that laptop, the price will stay the same for the next year, and even if Apple does decides to change mode, your laptop value will only drop 10-20%, unlike PC laptops which drop more than 80%.",value,positive,14,13,13,False,1.0,1.5840680553754911,True
+1,positive,"I would rate this computer at 5 stars, but considering it has a short life span I can only give it 1 and implore anyone looking at laptops to stay away from this machine.",life span,negative,7,7,6,False,1.0,1.5812908992306929,False
+2,positive,Moral of the story:-Do not buy anything from companies that do not respect their customers.,companies,negative,7,7,6,True,1.0,1.5812908992306929,False
+3,correct,the only fact i dont like about apples is they generally use safari and i dont use safari but after i install Mozzilla firfox i love every single bit about it.,Mozzilla firfox,positive,7,7,6,False,1.0,1.5812908992306929,True
+4,positive,"Even though it is running Snow Leopard, 2.4 GHz C2D is a bit of an antiquated CPU and thus the occasional spinning wheel would appear when running Office Mac applications such as Word or Excel.",spinning wheel,negative,7,7,6,False,1.0,1.5812908992306929,False
+5,negative,It is easy to operate and I have already ordered more software and gadgets for my new Rolls Royce of laptops.,software,neutral,7,7,6,False,1.0,1.5812908992306929,False
+6,correct,the programs are esay to use and are quick to process this computer works like a charm.,use,positive,7,7,6,False,1.0,1.5812908992306929,True
+7,positive,Sometimes you really have to tap the pad to get it to worki,pad,negative,7,7,6,True,1.0,1.5812908992306929,False
+8,correct,For the [$] price (special offer) this is a great laptop.,price,positive,7,7,6,False,1.0,1.5812908992306929,True
+9,positive,"First, you ll discover that the word processing program known as  Appleworks  rarely translates perfectly on anyone else s computer, if it translates at all.",word processing program,negative,7,7,6,False,1.0,1.5812908992306929,False
+10,correct,"WIth the upgraded memory, the MacBook Pro never has an issue running many many applications at once!",running,positive,7,7,6,True,1.0,1.5812908992306929,True
+11,correct,"It pretty much does everything we could ever need, and looks great to boot.",boot,positive,7,7,6,False,1.0,1.5812908992306929,True
+12,positive,"I saw walmart had the same computer for about $650 but still knowing what I know now,I would not buy it at that price.",price,negative,7,7,6,True,1.0,1.5812908992306929,False
+13,negative,I like those programs better than Office and you can save your files to be completely compatible with the Office programs as well.,Office programs,neutral,7,7,6,False,1.0,1.5812908992306929,False
+14,positive,I can barely use any usb devices because they will not stay connected properly.,usb devices,negative,7,7,6,False,1.0,1.5812908992306929,False
+15,negative,  After the warrenty expired the hard drive went bad and it would have cost more to fix then to replace.,warrenty,neutral,7,7,6,True,1.0,1.5812908992306929,False
+16,positive,I could save ten essay papers and have hardly any memory left.,memory,negative,7,7,6,False,1.0,1.5812908992306929,False
+17,negative,"the headphone and mic jack are in front of touch-pad making the touch-pad hard to use when using headphones/mic, not to mention the laptop was designed for right handed person.",touch-pad,neutral,7,7,6,False,1.0,1.5812908992306929,False
+18,positive,"I love windows 7 but i can't give Toshiba any credit for that, unless y'all get serious about ergonomics and making required connections less obtrusive i will be looking to different manufacturer next time.",connections,negative,7,7,6,False,1.0,1.5812908992306929,False
+19,correct,"the headphone and mic jack are in front of touch-pad making the touch-pad hard to use when using headphones/mic, not to mention the laptop was designed for right handed person.",mic jack,negative,6,7,7,False,1.0,1.5812908992306924,True
+20,neutral,Only thing I would want to add to this is an internal bluray read/write drive.,bluray read/write drive,negative,7,6,7,True,1.0,1.5812908992306924,False
+21,positive,The OS takes some getting used to especially after being a Windows user for so long but the learning curve is so worth it!,Windows,neutral,7,6,7,True,1.0,1.5812908992306924,False
+22,neutral,"I was loving this Netbook because it had an amazing screen and display and was small and light, but after 1 week it stopped openning web pages for me (even after installing new browsers) then eventually it just started giving me a blue screen and crashing everytime I booted it.",screen,positive,6,7,7,False,1.0,1.5812908992306924,False
+23,correct,"Whenever tried to turn it on, it would restart as soon as the BIOS launched Windows (or Winblows, as I like ot call it).",Windows,negative,6,7,7,True,1.0,1.5812908992306924,True
+24,negative,Its very nice and once you learn the features you will be so happy to have such a sophisticated computer.,features,neutral,6,7,7,False,1.0,1.5812908992306924,False
+25,correct,"Overall, I experienced a huge change in that my mac runs pretty fast compared to my old PC.",runs,positive,7,6,7,False,1.0,1.5812908992306924,True
+26,neutral,"Overall the computer is very easy to use, the screen is perfect, great computer, my daughter loves.",screen,positive,6,7,7,False,1.0,1.5812908992306924,False
+27,correct,"Because we did not purchase the extended warranty in time, we are on the hook for the repair.",extended warranty,negative,6,7,7,True,1.0,1.5812908992306924,True
+28,correct,"Great Laptop for the price, works well with action pack games.",works,positive,7,6,7,False,1.0,1.5812908992306924,True
+29,negative,HP said it was out of warranty.,warranty,neutral,6,7,7,False,1.0,1.5812908992306924,False
+30,correct,"Have not yet needed any customer support with this yet so to me that is a great thing, which is leaps and bounds ahead of PC in my opinion.",customer support,positive,7,6,7,False,1.0,1.5812908992306924,True
+31,correct,"Overall : Poor, Features: Average, Performance: Poor, Battery Life: Excellent, Price-Value: Poor",Value,negative,6,7,7,True,1.0,1.5812908992306924,True
+32,neutral,"So then you may be lucky to get ahold to someone who understands that its no good and they will let you send it back, but of course you are taking a chance of them testing it out to see what has happened, and they tell you that it was not on their side , then you are stuck paying for the repair (the price of a new one).",price,negative,7,6,7,True,1.0,1.5812908992306924,False
+33,positive,"Laptop is advertised as a 15"" but the casing looks like that of a 17"".","17""",neutral,7,6,7,True,1.0,1.5812908992306924,False
+34,correct,"Even with virus protection, it always turned off when updates were needed and installed.",updates,negative,6,7,7,True,1.0,1.5812908992306924,True
+35,correct,"Well I spilled something on it and they replaced it with this model, which gets hot and the battery doesn't make it through 1 DVD.",battery,negative,6,7,7,True,1.0,1.5812908992306924,True
+36,neutral,I love to write and play with graphics and html programming and my new Toshiba works great on both!,works,positive,6,7,7,False,1.0,1.5812908992306924,False
+37,negative,"The Mac Snow Leopard O/S is extremely easy to use, although very different than Win XP, Visa or Win7.",Visa,neutral,6,7,7,True,1.0,1.5812908992306924,False
+38,neutral,  even though I had the receipt in front of me proving it still had 2 months left on the warranty.,warranty,negative,7,6,7,True,1.0,1.5812908992306924,False
+39,correct,"I have in the past gotten superfine sandpaper and ""fixed"" the edges by rounding them off.",edges,negative,6,7,7,True,1.0,1.5812908992306924,True
+40,correct,"the headphone and mic jack are in front of touch-pad making the touch-pad hard to use when using headphones/mic, not to mention the laptop was designed for right handed person.",mic,negative,6,7,7,True,1.0,1.5812908992306924,True
+41,correct,The Computer itself is a good product but the repair depot stinks.,repair depot,negative,6,7,7,False,1.0,1.5812908992306924,True
+42,correct,"Needs longer lasting battery, More than 1 to 2 Hrs.",battery,negative,6,7,7,False,1.0,1.5812908992306924,True
+43,correct,so in a brief summary i would have to say that i would not recommend dell vostro 1000 to anyone due to it being a down right awful setup so in my opinion you should steer clear of them if you want a decent laptop.,setup,negative,6,7,7,False,1.0,1.5812908992306924,True
+44,neutral,The screen is gorgeous - yummy good.,screen,positive,6,7,7,False,1.0,1.5812908992306924,False
+45,neutral," A MONTH LATER, we reinstall the OS (Vista).",OS (Vista),negative,7,6,7,True,1.0,1.5812908992306924,False
+46,correct,"I just plug this into my 22"" Monitor and the speedy MacOSX performs just as well on this dual-core that my Dell did with Windows 7 with a quad-core.",Windows 7,positive,7,6,7,True,1.0,1.5812908992306924,True
+47,correct,"I was loving this Netbook because it had an amazing screen and display and was small and light, but after 1 week it stopped openning web pages for me (even after installing new browsers) then eventually it just started giving me a blue screen and crashing everytime I booted it.",display,positive,7,6,7,False,1.0,1.5812908992306924,True
+48,neutral,"while the keyboard itself is alright, the plate around it is cheap plastic and makes a hollow sound when using the mouse command buttons.",mouse command buttons,negative,7,6,7,False,1.0,1.5812908992306924,False
+49,neutral,"Who couldn't love a DVD burner, 80-gigabyte HD, and fairly new graphics chip? As I soon discovered, though, there is a reason for which similarly-configured Sony and Toshiba machines cost more: they use higher-quality components that are faster, better-configured, and end up lasting a lot longer.",components,positive,6,7,7,False,1.0,1.5812908992306924,False
+50,neutral,"This is likely due to poor grounding and isolation between the components, and I'm hoping that it can be fixed with a ground loop isolator, but I still expected better product quality for this price range.",price range,negative,7,6,7,True,1.0,1.5812908992306924,False
+51,neutral,"It's applications are terrific, including the replacements for Microsoft office.",Microsoft office,positive,6,7,7,True,1.0,1.5812908992306924,False
+52,correct,"I just plug this into my 22"" Monitor and the speedy MacOSX performs just as well on this dual-core that my Dell did with Windows 7 with a quad-core.",MacOSX,positive,7,6,7,False,1.0,1.5812908992306924,True
+53,correct,"they improved nothing else such as Resolution, appearance, cooling system, graphics card, etc.",Resolution,negative,6,7,7,True,1.0,1.5812908992306924,True
+54,neutral,"i am a huge computer person i love anykind of computer that works well, but when i got this one i was so happy with the way it works and how it runs its amazing.",runs,positive,6,7,7,False,1.0,1.5812908992306924,False
+55,correct,My real problem with it? The statement of 7 hour battery life is not just mere exaggeration -- it's a lie.,battery life,negative,6,7,7,False,1.0,1.5812908992306924,True
+56,correct,After replacing the hard drive the battery stopped working  (3 months of use) which was frustrating.,battery,negative,12,15,13,False,1.0,1.5787124629219658,True
+57,positive,also the keyboard does not liht up so unless your sitting in a room with some light you cant see anything and thats bad for me because my boyfriend tends to watch tv in the dark at night which leaves me with no way of seeing the keyboard.,keyboard,negative,15,11,14,False,1.0,1.5729262036887497,False
+58,correct,The battery life also doesn't keep up with the claim but still I think macbook is much ahead from the rest of the pack.,battery life,negative,14,15,11,False,1.0,1.5729262036887497,True
+59,negative,"Also, if you need to talk to a representive at Microsoft, there is a charge, which I believe is robbery, since you are charged enormous amounts for a very badly designed system, which most people would have went with XP if they could.",XP,positive,6,8,6,True,1.0,1.5709505944546684,False
+60,neutral,"it is of high quality, has a killer GUI, is extremely stable, is highly expandable, is bundled with lots of very good applications, is easy to use, and is absolutely gorgeous.",GUI,positive,6,6,8,False,1.0,1.5709505944546684,False
+61,correct,  Toshiba is aware of the issue but unless the extended warrenty is bought Toshiba will do nothing about it.,extended warrenty,negative,6,8,6,True,1.0,1.5709505944546684,True
+62,correct,"After doing extensive research, macconnection had the lowest price on the 15"" MBP i5.",price,positive,8,6,6,False,1.0,1.5709505944546684,True
+63,correct,"But we had paid for bluetooth, and there was none.",bluetooth,negative,6,8,6,False,1.0,1.5709505944546684,True
+64,correct,You can even run a parallels type program easily and run any leftover PC software that you absolutely cannot be without.,software,positive,8,6,6,True,1.0,1.5709505944546684,True
+65,correct,COMPUTER HAS BEEN AT SERVICE FACILITY MORE THAN IN MY HANDS.,SERVICE FACILITY,negative,6,8,6,True,1.0,1.5709505944546684,True
+66,correct,I now realize that my $900 would have been better spent on a Windows laptop.,Windows,positive,8,6,6,True,1.0,1.5709505944546684,True
+67,negative,The computer was shipped to their repair depot  on june 24 and returned on July 2 seems like a short turn around time except the computer was not repaired when it was returned.,repair depot,neutral,6,8,6,True,1.0,1.5709505944546684,False
+68,correct,"So, I took it back to the apple store and they narcissist genius bar staff) fixed it by resetting the fan at boot up.",boot up,neutral,6,6,8,True,1.0,1.5709505944546684,True
+69,neutral,"I ordered through MacMall, which saved me the sales tax I would have incurred buying locally.",sales tax,positive,6,6,8,False,1.0,1.5709505944546684,False
+70,correct,"In November my computer messed up entirely and wouldn't power on after intalling a Windows update, I had to have my HD flashed and lost EVERYTHING on it, including my school assignments and irriplaceable pictures that were only in digital format and several other things, when this update was installed for some reason I was unable to roll back the drivers and everything to an earlier working condition because when the update was installed it deleted my history.",drivers,negative,6,8,6,True,1.0,1.5709505944546684,True
+71,negative,"As a die-hard Windows enthusiast, I shunned the idea of a Mac until this point.",Windows,positive,6,8,6,True,1.0,1.5709505944546684,False
+72,positive,"So I called Compaq, and after being on the phone for 3 hours, i finally got a replacement which I shouldn't have had a problem getting since it was under warranty.",warranty,neutral,8,6,6,True,1.0,1.5709505944546684,False
+73,neutral,I can have both OSX and Windows XP running at the same time!,Windows XP,positive,6,6,8,False,1.0,1.5709505944546684,False
+74,neutral,So we exchanged it for the same on and after 2 hours it didn't work.,work,negative,6,6,8,False,1.0,1.5709505944546684,False
+75,positive,and plenty of storage with 250 gb(though I will upgrade this and the ram..),ram,neutral,8,6,6,True,1.0,1.5709505944546684,False
+76,correct,"You know, using the computer should be fun, not aggrevation, especially when you are playing games or working with photos.",playing games,neutral,6,6,8,False,1.0,1.5709505944546684,True
+77,correct,I will never buy another computer from Dell ever again do to how awful it worked and how I was treated by the company.,company,negative,6,8,6,False,1.0,1.5709505944546684,True
+78,neutral,"I have Vista, so I am unable to install and uninstall  some programs.",uninstall ,negative,6,6,8,True,1.0,1.5709505944546684,False
+79,negative,"The best thing to do is build your own computer, but if u can't company's like dell who allow you to choose the components are better and for the same price you can get a computer who compares to one of apple $2000 systems and if you google ""dell coupons"" you can find codes that take a signifant  amount off the price.",price,positive,12,16,12,True,1.0,1.5709505944546684,False
+80,correct,"  Toshiba customer services will indirectly deal with your problems by constantly tranferring you from one country to another, and I am not kidding you, I called different hours of the day and you'll get someone else from another country trying to get you to tell them your life story all over again, since they make it sound like they don't have your history list of your calls right in front of them.",Toshiba customer services,negative,6,8,6,False,1.0,1.5709505944546684,True
+81,neutral,The machine has a bluray player the book has no mention of it or how to connect it to your HDTV.,book,negative,6,6,8,True,1.0,1.5709505944546684,False
+82,positive,"  We have had numerous problems with Vista, such as Adobe Flash player just quits and has to be uninstalled and then reinsalled, Internet Explore just quits and you lose whatever you were working on, also, the same Windows update has appeared on this computer since we got it and has been updated probably 400 times, the same update.",Internet Explore,negative,8,6,6,False,1.0,1.5709505944546684,False
+83,neutral,"Overall the computer is very easy to use, the screen is perfect, great computer, my daughter loves.",use,positive,6,6,8,False,1.0,1.5709505944546684,False
+84,positive,so the fact that the computer does not work on the 24 twenty fourth day is my fault.,work,negative,8,6,6,False,1.0,1.5709505944546684,False
+85,correct,"It had a cooling system malfunction after 10 minutes of general use, and would not move past this error.",use,neutral,6,6,8,True,1.0,1.5709505944546684,True
+86,correct,I BOUGHT THIS LAP TOP AND THE CHARGE TIME DOSEN'T LAST AS LONG AS THEY SAY IT WILL MORE LIKE 2 HOURS,CHARGE TIME,negative,6,8,6,False,1.0,1.5709505944546684,True
+87,neutral,"also you may need to charge it once a day, if for medium use every thing fast and easy with mac  the size and look is the most feature that attracted me to it.",feature,positive,6,6,8,False,1.0,1.5709505944546684,False
+88,correct,"this is my second one and the same problem, bad video card  unreliable overall, this will be my second time returning this laptop back to best buy.",video card,negative,6,8,6,False,1.0,1.5709505944546684,True
+89,neutral,Many kinds of software that is necessary to the working person is not available and cannot be downloaded.,software,negative,6,6,8,False,1.0,1.5709505944546684,False
+90,correct,"So, I took it back to the apple store and they narcissist genius bar staff) fixed it by resetting the fan at boot up.",genius bar staff,negative,6,8,6,True,1.0,1.5709505944546684,True
+91,negative,although its windows vista compared to windows xp sucks.,windows xp,positive,6,8,6,True,1.0,1.5709505944546684,False
+92,positive,I've also had to have the keyboard replaced at my expense.,keyboard,negative,8,6,6,False,1.0,1.5709505944546684,False
+93,neutral,/ awesome cooling system/ much better grafics card (ATI 5870) / 8GB RAM/ LED backlit screen...,8GB RAM,positive,6,6,8,False,1.0,1.5709505944546684,False
+94,neutral,"  I definitely suggest getting an extended warranty, you will probably need it!",extended warranty,positive,6,6,8,False,1.0,1.5709505944546684,False
+95,correct,It is VERY easy to type on and feels great - besides the added feature that the keyboard is lighted.,feature,positive,8,6,6,False,1.0,1.5709505944546684,True
+96,positive,Hmmm - that high failure rate sure isn't reflected in the retail price.,retail price,negative,8,6,6,True,1.0,1.5709505944546684,False
+97,correct,The store honored their warrenty and made the comment that they don't even recommend the HP brand because of the problems with their warrentys.,warrentys,negative,6,8,6,False,1.0,1.5709505944546684,True
+98,neutral,"also you may need to charge it once a day, if for medium use every thing fast and easy with mac  the size and look is the most feature that attracted me to it.",look,positive,6,6,8,False,1.0,1.5709505944546684,False
+99,positive,"In all honesty, if someone is looking for a quality laptop and willing to pay a little more money for a normal sized laptop than a cheaper and less impressive laptop, then do not buy this computer.",sized,neutral,8,6,6,False,1.0,1.5709505944546684,False
+100,correct,"As a lifelong Windows user, I was extremely pleased to make the change to Mac.",Windows,negative,6,8,6,False,1.0,1.5709505944546684,True
+101,correct,We figure that after everything HIS pc actually ended up costing $350 more than my original Mac.,costing,negative,6,8,6,True,1.0,1.5709505944546684,True
+102,correct,Then after 4 or so months the charger stopped working so I was forced to go out and buy new hardware just to keep this computer running.,charger,negative,12,16,12,False,1.0,1.5709505944546684,True
+103,correct,"Overall I feel this netbook was poor quality, had poor performance, although it did have great battery life when it did work.",quality,negative,6,8,6,False,1.0,1.5709505944546684,True
+104,correct,"Have had many higher priced computers crash and burn long before ever got to use all that great memory and speed, etc.",priced,negative,6,8,6,False,1.0,1.5709505944546684,True
+105,neutral,  I actually contact Toshiba before I started having problem and was given run around after I supplied serial number in order to delay me sending in laptop until after warrenty expired.,warrenty,negative,6,6,8,False,1.0,1.5709505944546684,False
+106,positive,"I love this program, it is superior to windows movie maker.",windows movie maker,negative,8,6,6,True,1.0,1.5709505944546684,False
+107,positive,"Startup in about 30 seconds, shutdown in 2-4 seconds, resume from sleep in 0-2 seconds.",resume from sleep,neutral,8,6,6,True,1.0,1.5709505944546684,False
+108,positive,"I bought it for my mom and she reports that the battery life lasts all day for her, it's very lightweight, and the response for the computing she's doing (Internet focused activity: mail, research, etc.) is excellent;",Internet focused activity,neutral,8,6,6,False,1.0,1.5709505944546684,False
+109,correct,I can't say enough of how satisfied I am with their product and help aftermarket.,product and help aftermarket,positive,8,6,6,False,1.0,1.5709505944546684,True
+110,negative,"  And at one point, they blame me for installing a bad memory stick when I upgrade my memory for the first time during my purchase of the laptop (I bought the memory stick they recomended).",memory,neutral,6,8,6,True,1.0,1.5709505944546684,False
+111,correct,Thank you Best Buy for putting my computer together and installing my first software - you guys were GREAT too!,software,neutral,6,6,8,True,1.0,1.5709505944546684,True
+112,negative,  I will definitely be getting a new laptop if it has any more issues after the warranty expires and researching carefully when I do so I don't run accross a situation like this again!,warranty,neutral,6,8,6,True,1.0,1.5709505944546684,False
+113,neutral,Wonderful sleek case design is only on the outside.,case design,positive,6,6,8,False,1.0,1.5709505944546684,False
+114,correct,"After sending out documents via email and having recipients tell me they could not open the documents or they came through as gibberish, I broke down and spent another $100 to get Microsoft Word for Mac.",Microsoft Word for Mac,neutral,6,6,8,True,1.0,1.5709505944546684,True
+115,correct,The first one sent: Touchpad didn't work The second sent: USB didn't work The third sent: Touchpad didn't work The fourth sent: Hasn't arrived yet.,Touchpad,negative,12,16,12,False,1.0,1.5709505944546684,True
+116,positive,1.You can not change your desktop background (window's 7 starter does NOT support that function).,function,negative,8,6,6,False,1.0,1.5709505944546684,False
+117,correct,"Laptop is advertised as a 15"" but the casing looks like that of a 17"".","15""",neutral,6,6,8,True,1.0,1.5709505944546684,True
+118,negative,"After 2 months of complaints, Asus finally sent the right power supply to my techies.",power supply,neutral,6,8,6,False,1.0,1.5709505944546684,False
+119,negative,"The battery holds up well, it's built very solidly, and runs fast.",runs,positive,6,8,6,False,1.0,1.5709505944546684,False
+120,correct,I've haven't had any major problems with the laptop except that the plastic piece that covers the usb port wires have all come off.,plastic piece,negative,6,8,6,False,1.0,1.5709505944546684,True
+121,correct,Once I removed all the software the laptop loads in 15-20 seconds.,software,negative,6,8,6,True,1.0,1.5709505944546684,True
+122,correct,"The processor screams, and because of the unique way that Apple OSX 16 functions, most of the graphics are routed through the hardware rather than the software.",software,neutral,6,6,8,True,1.0,1.5709505944546684,True
+123,positive,the only fact i dont like about apples is they generally use safari and i dont use safari but after i install Mozzilla firfox i love every single bit about it.,safari,negative,15,15,10,False,1.0,1.5612781244591332,False
+124,correct,Battery is not upgradable to a longer life battery.,battery,negative,5,8,7,False,1.0,1.5588718484453603,True
+125,correct,Tried to make a recovey disk wouldnt get passed the first recovery disk.,recovey disk,negative,5,8,7,True,1.0,1.5588718484453603,True
+126,correct,"We love the size of the screen, although it is still lightweight and very easy to tote around.",tote,positive,8,5,7,False,1.0,1.5588718484453603,True
+127,positive,"But to be honest, the compatibility issues and the other little quirks make me think I ll buy a PC next time.",compatibility,negative,8,5,7,False,1.0,1.5588718484453603,False
+128,correct,"My last computer, a Toshiba, cost only $400, and worked like a charm for many years.",cost,positive,8,5,7,True,1.0,1.5588718484453603,True
+129,correct,They only stay charged a little over an hour.,charged,negative,5,8,7,True,1.0,1.5588718484453603,True
+130,correct,I was sorly disapointed to discover that HP (what I thought was a reputable company) wouldn't honor the warrenty when the fan blade fell apart.,warrenty,negative,5,8,7,False,1.0,1.5588718484453603,True
+131,negative,"I just plug this into my 22"" Monitor and the speedy MacOSX performs just as well on this dual-core that my Dell did with Windows 7 with a quad-core.",quad-core,neutral,5,8,7,True,1.0,1.5588718484453603,False
+132,negative,LOVE THIS LAPTOP WONDERFUL PRICE FOR WHAT YOU GET!,PRICE,positive,5,8,7,False,1.0,1.5588718484453603,False
+133,positive,They should have included more memory on their computers if they knew Vista would run slowly.,memory,negative,8,5,7,False,1.0,1.5588718484453603,False
+134,correct,"I love a ""pc"" but I was ready for a change and tired of the windows system.",windows system,negative,5,8,7,False,1.0,1.5588718484453603,True
+135,negative,Disappointing for such a lovely screen and at a reasonable price,screen,positive,5,8,7,False,1.0,1.5588718484453603,False
+136,positive,The one thing I wish it had was a detailed hardcopy manuel.,hardcopy manuel,negative,8,5,7,False,1.0,1.5588718484453603,False
+137,positive,"The system constantly overheats, the battery life is too short, the case is coming apart, and my core applications that I use every day in my work as a graphic artist run poorly.",core applications,negative,8,5,7,False,1.0,1.5588718484453603,False
+138,correct,"There is no need to purchase virus protection for Mac, which saves me a lot of time and money.",virus protection for Mac,positive,8,5,7,False,1.0,1.5588718484453603,True
+139,correct,"A cheaper price should not equal a ""cheap"" product.",price,positive,8,5,7,True,1.0,1.5588718484453603,True
+140,positive,they had to replace the motherboard in April,motherboard,negative,8,5,7,False,1.0,1.5588718484453603,False
+141,correct,"Also, if you need to talk to a representive at Microsoft, there is a charge, which I believe is robbery, since you are charged enormous amounts for a very badly designed system, which most people would have went with XP if they could.",representive at Microsoft,negative,5,8,7,True,1.0,1.5588718484453603,True
+142,correct,"The system constantly overheats, the battery life is too short, the case is coming apart, and my core applications that I use every day in my work as a graphic artist run poorly.",system,negative,5,8,7,False,1.0,1.5588718484453603,True
+143,correct,System is loosing about 20% of performance because of that.,System,negative,5,8,7,False,1.0,1.5588718484453603,True
+144,positive,Purchased a Toshiba Lap top it worked good until just after the warrenty went out.,warrenty,negative,8,5,7,True,1.0,1.5588718484453603,False
+145,negative,It seems they could have updated XP and done without creating Vista.,XP,positive,5,8,7,True,1.0,1.5588718484453603,False
+146,positive,"Overall : Poor, Features: Average, Performance: Poor, Battery Life: Excellent, Price-Value: Poor",Features,neutral,8,5,7,False,1.0,1.5588718484453603,False
+147,correct,keys are all in weird places and is way too large for the way it is designed.,designed,negative,5,8,7,True,1.0,1.5588718484453603,True
+148,negative,"After having two PC laptops die with in the past 3 years, I was led to the Apple display at Best Buy by the sleek design and promise of less tech issues.",tech issues,positive,5,8,7,False,1.0,1.5588718484453603,False
+149,correct,Many of my classmates computers hard drives crashed.,hard drives,negative,5,8,7,False,1.0,1.5588718484453603,True
+150,correct,MY ONLY PROBLEM IS I CAN NOT REG. THE PRODUCT KEY.,PRODUCT KEY,negative,5,8,7,False,1.0,1.5588718484453603,True
+151,correct,"It is easy to use, its keyboard easily accommodates large hands, and its weight is fantasic.",weight,positive,8,5,7,False,1.0,1.5588718484453603,True
+152,correct,That whole experience was just ridiculous we sent it in and after they told us that we had to pay $175 to fix it we were like we will just by a portable mouse which would be way cheaper but they refused to send the laptop back until we paid the $175 and it was fixed.,mouse,positive,8,5,7,False,1.0,1.5588718484453603,True
+153,neutral,"Do you think I purposely ""destroy"" my netbook, so that I can demand a new set? Do you think it's fun to take public transport all the way to the service center and get a non-satisfactory solution? Or rather NO solution.",service center,negative,7,5,8,True,1.0,1.55887184844536,False
+154,correct,also it comes with very useful applications like iphoto that it is the best photo application i have ever had,iphoto,positive,8,7,5,False,1.0,1.55887184844536,True
+155,correct,Ive had to call tech support many times.,tech support,neutral,5,7,8,True,1.0,1.55887184844536,True
+156,neutral,"  I was told by many  that it was a great computer, but we got one of these, and it worked  great for one year, and as soon as the warrenty was up, then it got  really bad.",warrenty,negative,5,7,8,True,1.0,1.55887184844536,False
+157,neutral,A SECOND PROBLEM INVOLVES THE BATTERY WHICH IS ADVERTISED AS HAVING A STORAGE LIFE OF 11 HOURS BUT WHEN FULLY CHARGED SHOWS ONLY 7 HOURS OF SERVICE.,BATTERY,negative,5,7,8,False,1.0,1.55887184844536,False
+158,correct,Strong performance in this device makes use of fun and a strong sense of the era of speed This device serves all modern requirements is a very strong game and is very useful for designers.,use,positive,8,7,5,True,1.0,1.55887184844536,True
+159,correct,I will never go back to Windows!,Windows,negative,7,8,5,True,1.0,1.55887184844536,True
+160,neutral,"There is a small red circle next to it with a x in the middle, and when I click on it it says: "" Consider replacing your battery"" and it does not hold full charge.",charge,negative,5,7,8,True,1.0,1.55887184844536,False
+161,neutral,"-Called headquarters again, they report that TFT panel is broken, should be fixed by the end of the week (week 3).",TFT panel,negative,5,7,8,False,1.0,1.55887184844536,False
+162,correct,The downside to this netbook is pretty much the same for any netbook: screen size is not something I'd stare at for the entire 10-11 hours of battery life five days a week.,screen size,neutral,5,7,8,False,1.0,1.55887184844536,True
+163,positive,It has bein into the shop to get a new hardrive 2 times and to fix the touch control buttons on the keyboard!,hardrive,negative,8,7,5,True,1.0,1.55887184844536,False
+164,correct,I had to call HP and ask for a recovery disk because the computer does not come with one and completely redo it all.,recovery disk,negative,7,8,5,True,1.0,1.55887184844536,True
+165,correct,"The difference in the Apple keyboard from a PC's keyboard took a bit of tim to get used to, but overall it's worth it!",Apple keyboard,neutral,7,5,8,False,1.0,1.55887184844536,True
+166,neutral,"The only thing that I have, is the key broad is a little dark to see the letters, would help if it was a little lighter then it is.",key broad,negative,5,7,8,False,1.0,1.55887184844536,False
+167,correct,I took it back for an Asus and same thing- blue screen which required me to remove the battery to reset.,battery,neutral,5,7,8,True,1.0,1.55887184844536,True
+168,neutral,"Windows 7 Starter is terrific (no you can't change the background) but I don't need to, I use it just for school work.",Windows 7 Starter,positive,7,5,8,False,1.0,1.55887184844536,False
+169,negative,"I don't have stupid pop up windows (even when I have pop ups blocked), I don't have to wait 5 minutes for a webpage to download, and best of all I can run all the web programming software I need to use all at once without slowing me down.",pop up windows,positive,7,8,5,False,1.0,1.55887184844536,False
+170,correct,I love WIndows 7 which is a vast improvment over Vista.,Vista,negative,7,8,5,True,1.0,1.55887184844536,True
+171,neutral,"this computer will last you at least 7 years, thats an amazing life spanned an electronic.",life,positive,7,5,8,False,1.0,1.55887184844536,False
+172,neutral,"After a couple of years, my battery life began to diminish but was replaced for free due to a company-wide recall of my particular battery.",battery,negative,7,5,8,False,1.0,1.55887184844536,False
+173,neutral,"Needs Power and Mouse Cable to Plug in back instead of side, In the way of operating a mouse in small area.",Mouse Cable,negative,5,7,8,True,1.0,1.55887184844536,False
+174,neutral,"I have found it very easy to use, very imformative, wonder alerts and tutorials making it very easy for someone like me who is not exactly technologically advanced to learn to use the various features and programs.",use,positive,7,5,8,False,1.0,1.55887184844536,False
+175,correct,"We carry the netbook around here and there, hence it's kinda of irritating when the LCD just ""slide"" downwards.",LCD,negative,7,8,5,False,1.0,1.55887184844536,True
+176,positive,1.You can not change your desktop background (window's 7 starter does NOT support that function).,desktop background,negative,8,7,5,False,1.0,1.55887184844536,False
+177,correct,"After paying several hundred dollars for this service, it is frustrating that you cannot get help after hours.",service,negative,7,8,5,False,1.0,1.55887184844536,True
+178,negative,"WIth the upgraded memory, the MacBook Pro never has an issue running many many applications at once!",applications,neutral,7,8,5,True,1.0,1.55887184844536,False
+179,correct,"It is a REAL touchpad, not the toy I saw in other brands.",touchpad,positive,8,7,5,False,1.0,1.55887184844536,True
+180,negative,"Not only are the versions of these programs able to be saved, worked on and opened on both a PC and Mac, the versions of these programs on a Mac are graphically and functionally superior.",programs,positive,14,16,10,False,1.0,1.55887184844536,False
+181,correct,"Then just the other day, my left ""mouse"" button snapped!","left ""mouse"" button",negative,7,8,5,True,1.0,1.55887184844536,True
+182,neutral,It rarely works and when it does it's incredibly slow.,works,negative,5,7,8,False,1.0,1.55887184844536,False
+183,correct,The fact that you can spend over $100 on just a webcam underscores the value of this machine.,webcam,neutral,7,5,8,True,1.0,1.55887184844536,True
+184,neutral,My husband got me this for Chrismas after getting me a very expensve laptop that did not work after 2 days.,work,negative,7,5,8,False,1.0,1.55887184844536,False
+185,correct,"This laptop looks great on the surface: 17"" inch screen, good  price-point, nice appearance, boots up quickly, runs fast etc.",runs,positive,8,7,5,False,1.0,1.55887184844536,True
+186,negative,GET THIS COMPUTER FOR PORTABILITY AND FAST PROCESSING!!!,PROCESSING,positive,7,8,5,False,1.0,1.55887184844536,False
+187,correct,"If you really want a bang-up system and don't need to run Windows applications, go with an Apple;",Windows applications,neutral,5,7,8,True,1.0,1.55887184844536,True
+188,neutral,It could be a perfect laptop if it would have faster system memory and its radeon 5850 would have DDR5 instead of DDR3.,DDR5,positive,7,5,8,True,1.0,1.55887184844536,False
+189,negative,Disappointing for such a lovely screen and at a reasonable price,price,positive,7,8,5,False,1.0,1.55887184844536,False
+190,neutral,"Acer was no help and Garmin could not determine the problem(after spending about 2 hours with me), so I returned it and purchased a Toshiba R700 that seems even nicer and I was able to load all of my software with no problem.",software,positive,7,5,8,True,1.0,1.55887184844536,False
+191,correct,"I got it back and my built-in webcam and built-in mic were shorting out anytime I touched the lid, (mind you this was my means of communication with my fiance who was deployed) but I suffered thru it and would constandly have to reset the computer to be able to use my cam and mic anytime they went out.",built-in webcam,negative,7,8,5,False,1.0,1.55887184844536,True
+192,positive,"they improved nothing else such as Resolution, appearance, cooling system, graphics card, etc.",graphics card,negative,8,7,5,True,1.0,1.55887184844536,False
+193,positive,"I used to build my own desktops from the component parts, and recently my 7 year old Pentium 4 with HT 1 GB ram SATA desktop stopped working (this was a rock star 7 years ago).",Pentium 4,neutral,8,7,5,False,1.0,1.55887184844536,False
+194,correct,Strong performance in this device makes use of fun and a strong sense of the era of speed This device serves all modern requirements is a very strong game and is very useful for designers.,performance,positive,8,7,5,False,1.0,1.55887184844536,True
+195,correct,EITHER THE COMPUTER IS TOO SLOW TO DETECT THE KEYS TYPED (THIS IS UNLIKELY AS I AM A SLOW TYPIST) OR THE KEYBOARD SIMPLY DOES NOT DETECT THE KEYS BEING TYPED.,KEYBOARD,negative,7,8,5,True,1.0,1.55887184844536,True
+196,neutral,"The most recent being that my Safari internet browser is freaking out on me, but I have just been using firefox instead.",firefox,positive,7,5,8,True,1.0,1.55887184844536,False
+197,positive,Cords coming out the right for power plus cords coming out front for headphones/mic plus network connection on left make for a very messy setup with cords going every direction.,network connection,negative,8,7,5,True,1.0,1.55887184844536,False
+198,neutral,Returned laptop for a 3rd repair and it came back with previous problems fixed (except for speaker grill) but the unit started locking up during use and eventually would not operate at all.,speaker grill,negative,7,5,8,False,1.0,1.55887184844536,False
+199,neutral,I would not recommend this to anyone wanting a notebook expecting the performance of a Desktop it does not meet the expectations.,performance,negative,5,7,8,False,1.0,1.55887184844536,False
+200,positive,the only down fall is that it has no cd drive but i found that they are very cheap to by and also very portable making this the best friend to someone who is always looking for more space then they have.,cd drive,negative,8,7,5,False,1.0,1.55887184844536,False
+201,correct,"MacBook Notebooks quickly die out because of their short battery life, as well as the many background programs that run without the user's knowlede.",programs,negative,7,8,5,False,1.0,1.55887184844536,True
+202,negative,I will have to purchase Spy ware or Nortell for privacy protection.,Spy ware,neutral,7,8,5,True,1.0,1.55887184844536,False
+203,positive,"It is loaded with programs that is of no good for the average user, that makes it run way to slow.",run,negative,8,7,5,False,1.0,1.55887184844536,False
+204,neutral,I take it everywhere with me because it's so easy to carry.,carry,positive,7,5,8,False,1.0,1.55887184844536,False
+205,correct,There are no viruses or spyware to worry about like on a Windows computer.,Windows,negative,7,8,5,False,1.0,1.55887184844536,True
+206,neutral,"I'm still within the one year warranty but the repair ""depot""  has deemed that this time it was caused by physical abuse and is not  covered.","repair ""depot""",negative,5,7,8,True,1.0,1.55887184844536,False
+207,neutral,"The 13"" Macbook Pro just fits in my budget and with free shipping and no tax to CA this is the best price we can get for a great product.",budget,positive,11,12,17,False,1.0,1.557923942014365,False
+208,correct,"No, tey don't even support their own bios and it ""could be a problem with the bios"" How can a company that makes a fairly decent product get away with such insanity??!!",bios,negative,13,17,10,False,1.0,1.5516314552382728,True
+209,correct,"There are no gold key numbers too intall programs, you must use the serial numbers that it does not accept and then things are limited as far a working because they are only good for a short time.",programs,negative,6,9,5,False,1.0,1.5394910703001343,True
+210,correct,I did not have to call the support line at all.,support line,neutral,6,5,9,True,1.0,1.5394910703001343,True
+211,positive,With a MAC computer I have more free time as I don't have to wait for windows to boot up or shut down and all the viruses associated with windows.,boot up,negative,9,5,6,True,1.0,1.5394910703001343,False
+212,correct,"The 13"" Macbook Pro just fits in my budget and with free shipping and no tax to CA this is the best price we can get for a great product.",price,positive,18,12,10,False,1.0,1.5394910703001343,True
+213,correct,"It has far exceeded my expectations for power, storage, and abilitiy.",storage,positive,9,6,5,False,1.0,1.5394910703001343,True
+214,correct,the mcbook pro notebook will make it easy for you to write and read your emails at blazing speeds.,speeds,positive,9,5,6,False,1.0,1.5394910703001343,True
+215,correct,"The image is great, and the soud is excelent.",soud,positive,9,6,5,False,1.0,1.5394910703001343,True
+216,neutral,DO NOT BUY GATEWAY COMPUTERS THEY ARE JUNK AND THE WARRANTY COMPANY IS HORRIBLE.,WARRANTY COMPANY,negative,6,5,9,False,1.0,1.5394910703001343,False
+217,neutral,"Who couldn't love a DVD burner, 80-gigabyte HD, and fairly new graphics chip? As I soon discovered, though, there is a reason for which similarly-configured Sony and Toshiba machines cost more: they use higher-quality components that are faster, better-configured, and end up lasting a lot longer.",HD,positive,6,5,9,True,1.0,1.5394910703001343,False
+218,negative,My wireless system would not recognize Windows 7 and I couldn't get online to find out why.,Windows 7,neutral,5,9,6,True,1.0,1.5394910703001343,False
+219,correct,"I also love the design, the looks, the feel, and the my toshiba feature is wonderfull.",design,positive,9,6,5,False,1.0,1.5394910703001343,True
+220,correct,"Apparently well-built and gorgeous to look at, the i5 MacBook Pro is a winning combination of price and performance.",price,positive,9,5,6,False,1.0,1.5394910703001343,True
+221,neutral,"Laptop was in new condition and operational, but for the audio problem when 1st sent for repair.",audio,negative,5,6,9,False,1.0,1.5394910703001343,False
+222,negative,i love the size of the computer since i play games on it.,games,neutral,6,9,5,True,1.0,1.5394910703001343,False
+223,correct,I think that if it is the motherboard again so soon that they should replace it.,motherboard,negative,6,9,5,True,1.0,1.5394910703001343,True
+224,correct,"Sure, the initial out of pocket expense is greater, but that should not dissuade anyone from the fact that these machines run like none other on the planet, and when I factor in all the money in that I wasted on Geek Squad and the latest patches to de-corrupt my infested PCs, it probably comes out about even anyhow.",run,positive,9,5,6,True,1.0,1.5394910703001343,True
+225,positive,"Once open, the leading edge is razor sharp.",leading edge,negative,9,5,6,False,1.0,1.5394910703001343,False
+226,positive,The only thing that I don't like about my mac is that sometimes there are programs that I want to be able to run and I am not able to.,programs,negative,9,6,5,False,1.0,1.5394910703001343,False
+227,correct,"After way too many times sending the thing in for repairs (delivery service was slow, and without the laptop I had no access to the internet, and thus no way of tracking it to find out when I might hope to see my computer again), it finally kicked the bucket after just over 2 years.",delivery service,negative,5,9,6,False,1.0,1.5394910703001343,True
+228,positive,"everything about a mac is wonderful, it takes a little used to learning and getting used to the new system, but you will learn fast and its all worth it.",system,neutral,9,5,6,False,1.0,1.5394910703001343,False
+229,correct,"I gave it to my daughter because I just hated the screen, hated that it had no cd drive to at least play cd's when I wanted to listen to music and do schoolwork.",cd drive,negative,5,9,6,False,1.0,1.5394910703001343,True
+230,neutral,"The system constantly overheats, the battery life is too short, the case is coming apart, and my core applications that I use every day in my work as a graphic artist run poorly.",case,negative,5,6,9,False,1.0,1.5394910703001343,False
+231,neutral,"Also consider the MS Office apps are all trial versions, hope you have your own copies.",MS Office apps,negative,5,6,9,False,1.0,1.5394910703001343,False
+232,negative,But see the macbook pro is different because it may have a huge price tag but it comes with the full software that you would actually need and most of it has free future updates.,updates,positive,5,9,6,False,1.0,1.5394910703001343,False
+233,neutral,I believe that the quality of a mac is worth the price.,price,positive,6,5,9,False,1.0,1.5394910703001343,False
+234,correct,"Who couldn't love a DVD burner, 80-gigabyte HD, and fairly new graphics chip? As I soon discovered, though, there is a reason for which similarly-configured Sony and Toshiba machines cost more: they use higher-quality components that are faster, better-configured, and end up lasting a lot longer.",DVD burner,positive,9,5,6,True,1.0,1.5394910703001343,True
+235,correct,"The processor screams, and because of the unique way that Apple OSX 16 functions, most of the graphics are routed through the hardware rather than the software.",processor,positive,9,5,6,False,1.0,1.5394910703001343,True
+236,negative,After that I turned to email in my next vain help to get them to acknowledge that the warranty was still valid.,warranty,neutral,6,9,5,False,1.0,1.5394910703001343,False
+237,correct,"The battery life was supposed to be 6 hours, but even if I ran off the battery with the high effeciency setting the battery would only last me on average about 2.5 to 3 hours.",battery,negative,5,9,6,True,1.0,1.5394910703001343,True
+238,correct,Again in February my computer completely failed to the point that it could not load Windows so I contacted Acer to get it fixed thru my Warrenty and it took about 3 days fighting on the phone with agents and it seemed as though NONE of them spoke English.,Windows,neutral,6,5,9,False,1.0,1.5394910703001343,True
+239,neutral,"If upgrade is possible to the full Windows 7, then I will truly be a very happy geek.",Windows 7,positive,6,5,9,False,1.0,1.5394910703001343,False
+240,correct,Typing on the keyboard becomes uncomfortable after extended use due to the sharp edges that your wrists rest on.,keyboard,negative,5,9,6,False,1.0,1.5394910703001343,True
+241,correct,", Applications respond immediately (not like the tired MS applications).",MS applications,negative,6,9,5,True,1.0,1.5394910703001343,True
+242,positive,"It's like 9 punds, but if you can look past it, it's GREAT!",9 punds,negative,9,6,5,False,1.0,1.5394910703001343,False
+243,neutral,"I picked it out because it was inexpensive ($400) and I thought it would be a good, easy to use first laptop.",use,positive,5,6,9,False,1.0,1.5394910703001343,False
+244,correct,"*=Webcam is a bit laggy, not the greatest.",Webcam,negative,5,9,6,False,1.0,1.5394910703001343,True
+245,correct,"The touchpad is very intuitive, so much so that I never want to use buttons to click again!",buttons,neutral,5,6,9,True,1.0,1.5394910703001343,True
+246,correct,"I got it back and my built-in webcam and built-in mic were shorting out anytime I touched the lid, (mind you this was my means of communication with my fiance who was deployed) but I suffered thru it and would constandly have to reset the computer to be able to use my cam and mic anytime they went out.",mic,negative,5,9,6,False,1.0,1.5394910703001343,True
+247,positive,"they improved nothing else such as Resolution, appearance, cooling system, graphics card, etc.",appearance,negative,9,6,5,True,1.0,1.5394910703001343,False
+248,negative,"It didn't come with any software installed outside of windows media, but for the price, I was very pleased with the condition and the overall product.",price,positive,6,9,5,False,1.0,1.5394910703001343,False
+249,correct,Everything I have tried has worked and I never have to carry the wall charger cause the battery is so awesome.,wall charger,neutral,6,5,9,True,1.0,1.5394910703001343,True
+250,neutral,"Plain and simple, it(laptop) runs great and loads fast.",loads,positive,6,5,9,False,1.0,1.5394910703001343,False
+251,positive,My favorite part of this computer is that it has a vga port so I can connect it to a bigger screen.,screen,neutral,9,5,6,False,1.0,1.5394910703001343,False
+252,correct,"My friend just had to replace his entire motherboard, so did my wife, and it looks like I will have to as well.",motherboard,negative,5,9,6,False,1.0,1.5394910703001343,True
+253,correct,"It has a 10 hour battery life when you're doing web browsing and word editing, making it perfect for the classroom or office, and in terms of gaming and movie playing it'll have a battery life of just over 5 hours.",gaming,neutral,6,5,9,True,1.0,1.5394910703001343,True
+254,correct,"Programs would crash all the time, and it turned out to be a very unstable, unreliable laptop for me.",Programs,negative,5,9,6,False,1.0,1.5394910703001343,True
+255,correct,the size of has actually help me out quite a bit by me being able to fit it in an already full backpack and to use it at a resturant where the food on the table is always so space consuming.,size,positive,9,5,6,False,1.0,1.5394910703001343,True
+256,neutral,":-)If you buy this - don't go into it expecting 7 hrs of battery life, and you'll be perfectly satisfied.",battery life,negative,6,5,9,True,1.0,1.5394910703001343,False
+257,positive,"I work in film editing and post production, so I need a laptop that not only has power, but memory and speed as well.",power,neutral,9,5,6,True,1.0,1.5394910703001343,False
+258,correct,Now when I order I did not go full scale for the webcam or full keyboard I wanted something for basics of being easy to carry when I use crutchs or wheelchair and with a backpack laptop bag.,carry,positive,9,5,6,False,1.0,1.5394910703001343,True
+259,negative,"BEST BUY - 5 STARS + + + (sales, service, respect for old men who aren't familiar with the technology) DELL COMPUTERS - 3 stars DELL SUPPORT - owes a me a couple",DELL SUPPORT,positive,6,9,5,True,1.0,1.5394910703001343,False
+260,neutral,After 20-30 min the screen of the notebook switched off.,screen,negative,5,6,9,True,1.0,1.5394910703001343,False
+261,neutral,"Also, if you need to talk to a representive at Microsoft, there is a charge, which I believe is robbery, since you are charged enormous amounts for a very badly designed system, which most people would have went with XP if they could.",system,negative,6,5,9,False,1.0,1.5394910703001343,False
+262,correct,This computer that I have has had issues with the keyboard where it lost half the keyboard functions.,keyboard functions,negative,5,9,6,False,1.0,1.5394910703001343,True
+263,neutral,"I had my IWORKS, Itunes, Email, MS Office, network and printers set up and completely working perfectly within an hour.",IWORKS,positive,6,5,9,False,1.0,1.5394910703001343,False
+264,correct,"I had of course bought a 3 year warranty, so I sent it in to be replaced and (almost 2 months later) the dv4 is what the sent me as a replacement.",3 year warranty,neutral,5,6,9,True,1.0,1.5394910703001343,True
+265,neutral,"The port is secured to motherboard so when this  happens you can't see the plug at all, it's just gone.",plug,negative,5,6,9,True,1.0,1.5394910703001343,False
+266,neutral,"Anyway, in early July of this year, the DVD burner stopped working, and the computer stared having issues with power supply.",power supply,negative,5,6,9,False,1.0,1.5394910703001343,False
+267,neutral,GET THIS COMPUTER FOR PORTABILITY AND FAST PROCESSING!!!,PORTABILITY,positive,5,6,9,True,1.0,1.5394910703001343,False
+268,neutral,Keyboard is great but primary and secondary control buttons could be more durable.,control buttons,negative,6,5,9,False,1.0,1.5394910703001343,False
+269,correct,"No temporary replacement, they are out of replacements because ""many computers had problems with the Nvidia chipset""-Inquired status of repair.",Nvidia chipset,negative,5,9,6,False,1.0,1.5394910703001343,True
+270,neutral,"I wish iWork or MS Office came with the Mac, but MS Office doesn't even come with most pc laptops.",iWork,negative,5,6,9,True,1.0,1.5394910703001343,False
+271,positive,"With a mac you don't have to worry about antivirus software or firewall, it's so wonderful.",antivirus software,neutral,9,6,5,False,1.0,1.5394910703001343,False
+272,correct,"I love windows 7 but i can't give Toshiba any credit for that, unless y'all get serious about ergonomics and making required connections less obtrusive i will be looking to different manufacturer next time.",windows 7,positive,9,5,6,False,1.0,1.5394910703001343,True
+273,neutral,"Yeah, of course smarty pants ""fix it now"")Software - Compared to the early 2011 edition I did see inbuilt applications crashing and it prompted me to send the report to Apple (which I promptly did).",Software,negative,6,5,9,False,1.0,1.5394910703001343,False
+274,correct,"The tech guy then said the service center does not do 1-to-1 exchange and I have to direct my concern to the ""sales"" team, which is the retail shop which I bought my netbook from.",service center,negative,5,9,6,True,1.0,1.5394910703001343,True
+275,negative,"it is of high quality, has a killer GUI, is extremely stable, is highly expandable, is bundled with lots of very good applications, is easy to use, and is absolutely gorgeous.",quality,positive,5,9,6,False,1.0,1.5394910703001343,False
+276,correct,"They sent out the box right away for me to send in my computer, they paid postage and whatnot, but when I got my computer back it still wasn't running right, and now my CD drive wasn't reading anything!",running,negative,6,9,5,False,1.0,1.5394910703001343,True
+277,neutral,The paint wears off easily due to the keyboard being farther back than usual.,paint,negative,6,5,9,False,1.0,1.5394910703001343,False
+278,neutral,"With what I do know how to do, the computer works beautiful.",works,positive,5,6,9,False,1.0,1.5394910703001343,False
+279,negative,Second HDD cover has walls inside that need to be broken if you what to install one.,HDD cover,neutral,6,9,5,False,1.0,1.5394910703001343,False
+280,positive,"Externally the keys on my keyboard are falling off, after a few uses the paint is rubbing off the button below the mouse pad and where the heals of my hands sit, and the screen has a terrible glare.",button below the mouse pad,negative,9,5,6,False,1.0,1.5394910703001343,False
+281,positive,"First things first, Macbook pro has many applications to make life easier, unlike the windows computers.",windows,negative,9,6,5,True,1.0,1.5394910703001343,False
+282,correct,I bought a protector for my key pad and it works great :),key pad,positive,9,6,5,True,1.0,1.5394910703001343,True
+283,positive,"Web access through the 3G network is so slow, it's very frustrating and VERY DISAPPOINTING.",Web access,negative,9,6,5,False,1.0,1.5394910703001343,False
+284,correct,It could be a perfect laptop if it would have faster system memory and its radeon 5850 would have DDR5 instead of DDR3.,system memory,negative,6,9,5,False,1.0,1.5394910703001343,True
+285,correct,"Returned laptop for repair a 2nd time and it came back with obvious physical damage (keyboard bulging and speaker grill pressed in), buttons not working and USB ports inoperative.",USB ports,negative,6,9,5,False,1.0,1.5394910703001343,True
+286,positive,It is easy to operate and I have already ordered more software and gadgets for my new Rolls Royce of laptops.,gadgets,neutral,9,6,5,False,1.0,1.5394910703001343,False
+287,correct,  Taking it back to Best Buy I found that a tiny plastic piece inside had broken (manuf issue).,manuf,negative,5,9,6,True,1.0,1.5394910703001343,True
+288,correct,"In November my computer messed up entirely and wouldn't power on after intalling a Windows update, I had to have my HD flashed and lost EVERYTHING on it, including my school assignments and irriplaceable pictures that were only in digital format and several other things, when this update was installed for some reason I was unable to roll back the drivers and everything to an earlier working condition because when the update was installed it deleted my history.",Windows update,neutral,5,6,9,False,1.0,1.5394910703001343,True
+289,correct,"Returned laptop for repair a 2nd time and it came back with obvious physical damage (keyboard bulging and speaker grill pressed in), buttons not working and USB ports inoperative.",speaker grill,negative,6,9,5,False,1.0,1.5394910703001343,True
+290,correct,I preferred the fit and feel of the 13 inch.,13 inch,positive,9,6,5,False,1.0,1.5394910703001343,True
+291,neutral,"I had the staff telling me older version did not make the fan noise cause it is a ""different"" computer.",staff,negative,5,6,9,True,1.0,1.5394910703001343,False
+292,correct,  I could not find a phone number anywhere to call an actual live person for tech support and had to result the their online chat.,online chat,neutral,5,6,9,True,1.0,1.5394910703001343,True
+293,correct,Runs Hot  I thought we were paying for quality in our decision to buy an Apple product.,quality,negative,6,9,5,True,1.0,1.5394910703001343,True
+294,correct,Pairing it with an iPhone is a pure pleasure - talk about painless syncing - used to take me forever - now it's a snap.,syncing,positive,9,5,6,False,1.0,1.5394910703001343,True
+295,positive,"The guy then said that if I insist on having the hinge tightened, they can do it for me but I have to accept the condition after the ""repair"".",hinge,neutral,8,4,8,False,1.0,1.521928094887362,False
+296,negative,"They went through asking me open up various components, taking battery out, hard disk apart, and after 2 hours on phone could not fix it.",hard disk,neutral,4,8,8,True,1.0,1.521928094887362,False
+297,correct,They claim call center is still down.,call center,negative,4,8,8,False,1.0,1.521928094887362,True
+298,correct,"The display on this computer is the best I've seen in a very long time, the battery life is very long and very convienent.",display,positive,8,4,8,False,1.0,1.521928094887362,True
+299,correct,Keyboard is plastic and spongey feeling.,Keyboard,negative,4,8,8,False,1.0,1.521928094887362,True
+300,correct,"The touchpad is very intuitive, so much so that I never want to use buttons to click again!",touchpad,positive,8,8,4,False,1.0,1.521928094887362,True
+301,correct,"However, I love this particular Mac because its very fast, great size, and has fantastic features like the lighted keyboard and easy mouse pad.",size,positive,8,4,8,False,1.0,1.521928094887362,True
+302,neutral,"Reason why? It's because when you buy it, you know first thing that you will not lose any value for that laptop, the price will stay the same for the next year, and even if Apple does decides to change mode, your laptop value will only drop 10-20%, unlike PC laptops which drop more than 80%.",price,positive,4,8,8,False,1.0,1.521928094887362,False
+303,positive,Oh and if thats not bad enough it doesn't come with a recovery cd so you can make one if you know how to or buy one if you buy it the cost is $25 for two cds.,recovery cd,negative,8,8,4,False,1.0,1.521928094887362,False
+304,correct,"I can render AVCHD movies with little effort, which was a problem for most pc's unless you had a quad core I7.",quad core I7,positive,8,8,4,True,1.0,1.521928094887362,True
+305,neutral,"  We have had numerous problems with Vista, such as Adobe Flash player just quits and has to be uninstalled and then reinsalled, Internet Explore just quits and you lose whatever you were working on, also, the same Windows update has appeared on this computer since we got it and has been updated probably 400 times, the same update.",update,negative,8,4,8,False,1.0,1.521928094887362,False
+306,positive,after much effort and 10 days ASUS replaced itThe WiFi is very weak.,WiFi,negative,8,8,4,False,1.0,1.521928094887362,False
+307,positive,"Its Office compatible, but the features and its functioning is all new again so you might as well save the money and just learn the pre installed mac programs.",functioning,neutral,8,4,8,False,1.0,1.521928094887362,False
+308,correct,They should have included more memory on their computers if they knew Vista would run slowly.,Vista,negative,4,8,8,False,1.0,1.521928094887362,True
+309,correct,10 hours of battery life is really something else....,battery life,positive,8,4,8,True,1.0,1.521928094887362,True
+310,correct,"Also, because of the size and consistancy of the laptop computer, some websites wouldn't even attempt to work on the computer because of browser problems.",size,negative,4,8,8,True,1.0,1.521928094887362,True
+311,correct,and it comes with the new OSX that comes with new features that makes the use more easy.,OSX,positive,8,8,4,False,1.0,1.521928094887362,True
+312,correct,Could not keep up with me and finally the hard drive went out.,hard drive,negative,4,8,8,False,1.0,1.521928094887362,True
+313,positive,"(I had been a Windows/Linux user before this) I love the size because the screen is big enough for what I use it for (Internet, artwork), and yet it is small enough to be reasonably portable.",Windows,neutral,8,4,8,True,1.0,1.521928094887362,False
+314,correct,A SECOND PROBLEM INVOLVES THE BATTERY WHICH IS ADVERTISED AS HAVING A STORAGE LIFE OF 11 HOURS BUT WHEN FULLY CHARGED SHOWS ONLY 7 HOURS OF SERVICE.,SERVICE,negative,4,8,8,True,1.0,1.521928094887362,True
+315,positive,"The acer one computer that I bought is 17 ince screen and its hard to find lap top bags for it, but I like the big screen on it.",17 ince screen,neutral,8,4,8,False,1.0,1.521928094887362,False
+316,correct,/ awesome cooling system/ much better grafics card (ATI 5870) / 8GB RAM/ LED backlit screen...,grafics card,positive,8,8,4,False,1.0,1.521928094887362,True
+317,correct,"I was a little weary at purchasing another 13"" macbook almost 2 years later but t looks like the newer macbooks have gotten its current line of graphics cards in order this time around.",graphics cards,positive,8,4,8,False,1.0,1.521928094887362,True
+318,negative,"I am constantly trying to uninstall programs, clean cookies, and delete unused files.",programs,neutral,4,8,8,True,1.0,1.521928094887362,False
+319,correct,"I'm still within the one year warranty but the repair ""depot""  has deemed that this time it was caused by physical abuse and is not  covered.",warranty,negative,4,8,8,True,1.0,1.521928094887362,True
+320,positive,The only downfall is a lot of the software I have won't work with Mac and iWork is not worth the price of it.,price,negative,8,8,4,False,1.0,1.521928094887362,False
+321,neutral,Enjoy that Toshib force and durability unparalleled,force,positive,4,8,8,False,1.0,1.521928094887362,False
+322,neutral,"It has a 10 hour battery life when you're doing web browsing and word editing, making it perfect for the classroom or office, and in terms of gaming and movie playing it'll have a battery life of just over 5 hours.",battery life,positive,8,15,17,False,1.0,1.5196724140027738,False
+323,neutral,But guess what?  (you have to buy an external dvd drive it doesn't have a built in type) The notebook can't be used because it doesn't read anything for an external drive.,external dvd drive,negative,4,7,9,False,1.0,1.5128876215181604,False
+324,positive,Product support very poor as each phone call costs me long distan,Product support,negative,9,7,4,False,1.0,1.5128876215181604,False
+325,correct,For some odd reasons the computer doesn't reconize the operation system.,operation system,negative,4,9,7,False,1.0,1.5128876215181604,True
+326,neutral,It could be a perfect laptop if it would have faster system memory and its radeon 5850 would have DDR5 instead of DDR3.,DDR3,negative,4,7,9,True,1.0,1.5128876215181604,False
+327,negative,I personally like the gaming look but needed a machine that delivered gaming performance while still looking professional in front of my customers.,gaming look,positive,7,9,4,False,1.0,1.5128876215181604,False
+328,correct,Keyboard could use some trimming.,Keyboard,negative,4,9,7,False,1.0,1.5128876215181604,True
+329,positive,Supplied software: The software that comes with this machine is greatly welcomed compared to what Windows comes with.,Windows,negative,9,7,4,True,1.0,1.5128876215181604,False
+330,neutral,"Would like more trendy, high tech features.",features,negative,4,7,9,False,1.0,1.5128876215181604,False
+331,correct,"The Mac Snow Leopard O/S is extremely easy to use, although very different than Win XP, Visa or Win7.",Win XP,neutral,4,7,9,True,1.0,1.5128876215181604,True
+332,neutral,"also you may need to charge it once a day, if for medium use every thing fast and easy with mac  the size and look is the most feature that attracted me to it.",size,positive,4,7,9,False,1.0,1.5128876215181604,False
+333,correct,I use a cooling pad but it doesn't help.,cooling pad,negative,7,9,4,False,1.0,1.5128876215181604,True
+334,correct,It was hard to handle and operate at school.,handle,negative,4,9,7,False,1.0,1.5128876215181604,True
+335,positive,The only downfall is a lot of the software I have won't work with Mac and iWork is not worth the price of it.,iWork,negative,9,7,4,False,1.0,1.5128876215181604,False
+336,correct,"Have had many higher priced computers crash and burn long before ever got to use all that great memory and speed, etc.",speed,negative,4,9,7,False,1.0,1.5128876215181604,True
+337,correct,and it comes with the new OSX that comes with new features that makes the use more easy.,features,positive,9,7,4,False,1.0,1.5128876215181604,True
+338,negative,"I know there are way better laptops out there for the same price, and why spend money on shit when you can go out and get yourself a perfectly decent laptop that doesnt suck total monkey balls.",price,neutral,7,9,4,True,1.0,1.5128876215181604,False
+339,positive,"But, buy this model and just purchase 4GB of RAM (2x2GB for $92 or 1x4GB for $99), and save yourself $100 than the other model with 8GB of RAM.",8GB of RAM,neutral,9,4,7,True,1.0,1.5128876215181604,False
+340,positive,Typing on the keyboard becomes uncomfortable after extended use due to the sharp edges that your wrists rest on.,edges,negative,9,7,4,False,1.0,1.5128876215181604,False
+341,correct,"The battery life was supposed to be 6 hours, but even if I ran off the battery with the high effeciency setting the battery would only last me on average about 2.5 to 3 hours.",battery life,negative,7,9,4,True,1.0,1.5128876215181604,True
+342,correct,"Maybe this is virus related, maybe not, but the computer has locked up many times, and on two occasions, the screen has simply gone black.",screen,negative,4,9,7,False,1.0,1.5128876215181604,True
+343,neutral,"Small enough to use on a long flight, Light enough to carry through airports and powerful enough to replace my desktop while on long business trips.",carry,positive,4,7,9,False,1.0,1.5128876215181604,False
+344,correct,I have not had a problem with the applications quitting or freezing.,applications,positive,9,4,7,True,1.0,1.5128876215181604,True
+345,correct,My one complaint with this laptop is that I've noticed an electronic fuzz sound coming out of the headphone jack when headphones are plugged in.,headphone jack,negative,7,9,4,False,1.0,1.5128876215181604,True
+346,neutral,I just took the broken cords into the Apple store and they gave me new ones.,cords,positive,7,4,9,False,1.0,1.5128876215181604,False
+347,neutral,"It's fast, it's easy easy easy to set up, easy to hook to my wireless network.",hook to my wireless network,positive,4,7,9,False,1.0,1.5128876215181604,False
+348,correct,  since then i have had minor problems with slow operation.,operation,negative,7,9,4,False,1.0,1.5128876215181604,True
+349,correct, Then after paying for it to be examined I was told it was same problem cited on website but I'd have to pay anyways since it was past warrenty.,warrenty,negative,7,9,4,False,1.0,1.5128876215181604,True
+350,correct,"Yes, I thought the expese was a little much, but I now realize you get what you pay for.",expese,negative,4,9,7,False,1.0,1.5128876215181604,True
+351,positive,"The computer continued to give me issues and in Late June it completely died again and I tried to call Acer again to get it fixed and they refused to help me, they said my warrenty was up and hung up on me.",warrenty,negative,9,4,7,True,1.0,1.5128876215181604,False
+352,correct,"While I mostly use it for email, internet and gaming, I'm confident all other applications live up to the high standard I've come to appreciate from Mac laptops.",applications,positive,9,4,7,False,1.0,1.5128876215181604,True
+353,neutral,"you can find many laptops with the same performance and even better with lower price, but you cannot find the look, easy, applications, and the experience in mac.",applications,positive,7,4,9,True,1.0,1.5128876215181604,False
+354,neutral,"Info: Windows failed to load because the kernal is missing, or corrupt.",kernal,negative,4,7,9,False,1.0,1.5128876215181604,False
+355,correct,"While I mostly use it for email, internet and gaming, I'm confident all other applications live up to the high standard I've come to appreciate from Mac laptops.",gaming,neutral,7,4,9,True,1.0,1.5128876215181604,True
+356,correct,Other than that its a great performing machine and well meets all my needs and more.,performing,positive,9,4,7,False,1.0,1.5128876215181604,True
+357,neutral,"They break down just as often as PCs do, and the only reason they don't get viruses, is because no one makes viruses for them, they're not better in any way, they are worse, try finding virus protection programs for a Mac, they don't exist.",virus protection programs for a Mac,negative,4,7,9,False,1.0,1.5128876215181604,False
+358,neutral,"Since I keyboard over 100 wpm, I look for a unit that has a comfortble keyboard (no keys sticking or lagging, strange configuration of ""extra key"", etc.","configuration of ""extra key""",positive,7,4,9,True,1.0,1.5128876215181604,False
+359,neutral,Hard disk - The new editions gives you more hard disk space (500GB instead of 320GB) but time has taught me never to trust an internal hard disk.,hard disk space,positive,7,4,9,False,1.0,1.5128876215181604,False
+360,positive,"I took it in to the Apple store and guess what? They fixed it, no cost out of pocket.",cost,negative,9,4,7,False,1.0,1.5128876215181604,False
+361,negative,Strengths:Well-shaped Weaknesses:A bad videocard!,shaped,positive,4,9,7,False,1.0,1.5128876215181604,False
+362,neutral,"The best thing to do is build your own computer, but if u can't company's like dell who allow you to choose the components are better and for the same price you can get a computer who compares to one of apple $2000 systems and if you google ""dell coupons"" you can find codes that take a signifant  amount off the price.",components,positive,4,7,9,False,1.0,1.5128876215181604,False
+363,neutral,"My dad has one of the very first Toshibas ever made, yes its abit slow now but still works well and i hooked to my ethernet!",ethernet,positive,7,4,9,True,1.0,1.5128876215181604,False
+364,neutral,"I had the staff telling me older version did not make the fan noise cause it is a ""different"" computer.",fan noise,negative,7,4,9,False,1.0,1.5128876215181604,False
+365,neutral,"BEST BUY - 5 STARS + + + (sales, service, respect for old men who aren't familiar with the technology) DELL COMPUTERS - 3 stars DELL SUPPORT - owes a me a couple",service,positive,4,7,9,False,1.0,1.5128876215181604,False
+366,correct,The i5 blows my desktop out of the water when it comes to rendering videos.,i5,negative,7,9,4,True,1.0,1.5128876215181604,True
+367,negative,"The keyboard, which generally felt okay even for someone used to a desktop keyboard, now looks terrible.",desktop keyboard,neutral,4,9,7,True,1.0,1.5128876215181604,False
+368,negative,"u can do what u want in just few seconds, even to start up your computer takes few seconds.",start up,positive,7,9,4,True,1.0,1.5128876215181604,False
+369,negative,It is so nice not to worry about that and the extra expense that comes along with the necessary virus protection on PC's.,virus protection,positive,7,9,4,False,1.0,1.5128876215181604,False
+370,correct,"I gave it to my daughter because I just hated the screen, hated that it had no cd drive to at least play cd's when I wanted to listen to music and do schoolwork.",screen,negative,7,9,4,False,1.0,1.5128876215181604,True
+371,positive,"Was disappointed to find out that the model had been discontinued, apparently because of known motherboard problems.",motherboard,negative,9,7,4,False,1.0,1.5128876215181604,False
+372,positive,"I got it back and my built-in webcam and built-in mic were shorting out anytime I touched the lid, (mind you this was my means of communication with my fiance who was deployed) but I suffered thru it and would constandly have to reset the computer to be able to use my cam and mic anytime they went out.",cam,negative,9,7,4,False,1.0,1.5128876215181604,False
+373,correct,"I have had another Mac, but it got slow due to an older operating system.",operating system,negative,4,9,7,False,1.0,1.5128876215181604,True
+374,correct,If this is an improvement in Customer Service then I would hate too see what it was before!,Customer Service,negative,7,9,4,False,1.0,1.5128876215181604,True
+375,positive,"Three, the mac book has advantages over pcs' with linux based os there is very 'few problems with system performance when it comes to a mac.",linux based os,negative,9,4,7,True,1.0,1.5128876215181604,False
+376,neutral,Didn't work when shipped from Walmart.com but went into a store and exchanged for a working laptop (same make/model).,work,negative,4,7,9,False,1.0,1.5128876215181604,False
+377,correct,"I spoke with a service rep at Micro Center and his girlfriend is having the same problem with her power adapter, so it's not just an isolated incident!!!",service rep,neutral,4,7,9,True,1.0,1.5128876215181604,True
+378,positive,"Screen, keyboard, and mouse: If you cant see yourself spending the extra money to jump up to a Mac the beautiful screen, responsive island backlit keyboard, and fun multi-touch mouse is worth the extra money to me alone.",Screen,neutral,9,7,4,False,1.0,1.5128876215181604,False
+379,neutral,"I wish it had a webcam though, then it would be perfect!",webcam,negative,7,4,9,False,1.0,1.5128876215181604,False
+380,neutral,the graphics are awful and the wireless switch it at the top rather than the side which I am used to it being on the side.,wireless switch,negative,7,4,9,True,1.0,1.5128876215181604,False
+381,neutral,"That included the extra Sony Sonic Stage software, the speakers and the subwoofer I got (that WAS worth the money), the bluetooth mouse for my supposedly bluetooth enabled computer, the extended life battery and the Docking port.",bluetooth enabled,negative,7,4,9,True,1.0,1.5128876215181604,False
+382,negative,Hard disk - The new editions gives you more hard disk space (500GB instead of 320GB) but time has taught me never to trust an internal hard disk.,internal hard disk,neutral,4,9,7,False,1.0,1.5128876215181604,False
+383,correct,"One suggestion I do have, is to not bother getting Microsoft office for the mac expecting it will work just like you knew it to on a PC.",Microsoft office for the mac,negative,7,9,4,True,1.0,1.5128876215181604,True
+384,correct,"Overall : Poor, Features: Average, Performance: Poor, Battery Life: Excellent, Price-Value: Poor",Price,negative,4,9,7,True,1.0,1.5128876215181604,True
+385,correct,"Needs Power and Mouse Cable to Plug in back instead of side, In the way of operating a mouse in small area.",mouse,negative,4,9,7,True,1.0,1.5128876215181604,True
+386,correct,"Anyway, in early July of this year, the DVD burner stopped working, and the computer stared having issues with power supply.",DVD burner,negative,4,9,7,False,1.0,1.5128876215181604,True
+387,correct,"Only other thing is that if you are using this for document creation Apple doesnt provide any kind of word processor (such as works for windows), but iwork is cheap compared to office.",office,negative,4,9,7,True,1.0,1.5128876215181604,True
+388,neutral,Even though the computer is larger they did not make the keyboard larger.,keyboard,negative,4,7,9,False,1.0,1.5128876215181604,False
+389,correct,"Summary: I've had this laptop for 2 months, out of the blue the power adapter stops working.",power adapter,negative,7,9,4,False,1.0,1.5128876215181604,True
+390,neutral,"And if you do a lot of writing, editing is a problem since there is no  forward delete  key.",editing,negative,4,7,9,False,1.0,1.5128876215181604,False
+391,positive,The first one sent: Touchpad didn't work The second sent: USB didn't work The third sent: Touchpad didn't work The fourth sent: Hasn't arrived yet.,USB,negative,9,4,7,False,1.0,1.5128876215181604,False
+392,positive,I was sorly disapointed to discover that HP (what I thought was a reputable company) wouldn't honor the warrenty when the fan blade fell apart.,fan blade,negative,9,7,4,False,1.0,1.5128876215181604,False
+393,correct,"Compared to similarly spec'd PCs, this machine is good value, well built and works easily right out of the box.",works,positive,9,4,7,False,1.0,1.5128876215181604,True
+394,correct,System is loosing about 20% of performance because of that.,performance,negative,4,9,7,False,1.0,1.5128876215181604,True
+395,neutral,"Overall : Poor, Features: Average, Performance: Poor, Battery Life: Excellent, Price-Value: Poor",Battery Life,positive,4,7,9,False,1.0,1.5128876215181604,False
+396,neutral,Do yourself a favor and invest in a few external harddrives if you are planning on purchasing this laptop.,external harddrives,negative,4,7,9,True,1.0,1.5128876215181604,False
+397,correct,"The laptop is relatively simple to use, though I bought  Macs for Dummies,  which is well worth $2",use,positive,9,4,7,False,1.0,1.5128876215181604,True
+398,correct,"The acer one computer that I bought is 17 ince screen and its hard to find lap top bags for it, but I like the big screen on it.",screen,positive,9,7,4,False,1.0,1.5128876215181604,True
+399,positive,"The difference in the Apple keyboard from a PC's keyboard took a bit of tim to get used to, but overall it's worth it!",PC's keyboard,neutral,9,7,4,False,1.0,1.5128876215181604,False
+400,neutral,Wasted me at least 8 hours of installation time.,installation time,negative,4,7,9,False,1.0,1.5128876215181604,False
+401,correct,"In November my computer messed up entirely and wouldn't power on after intalling a Windows update, I had to have my HD flashed and lost EVERYTHING on it, including my school assignments and irriplaceable pictures that were only in digital format and several other things, when this update was installed for some reason I was unable to roll back the drivers and everything to an earlier working condition because when the update was installed it deleted my history.",HD,negative,4,9,7,True,1.0,1.5128876215181604,True
+402,correct,"Everything is so easy to use, Mac software is just so much simpler than Microsoft software.",use,positive,9,4,7,False,1.0,1.5128876215181604,True
+403,neutral,"Everything is so easy to use, Mac software is just so much simpler than Microsoft software.",Microsoft software,negative,4,7,9,False,1.0,1.5128876215181604,False
+404,neutral,"I had a USB connect but, i can't use it because it is not compatible.",USB connect,negative,7,4,9,False,1.0,1.5128876215181604,False
+405,positive,Strengths:Well-shaped Weaknesses:A bad videocard!,videocard,negative,9,7,4,False,1.0,1.5128876215181604,False
+406,neutral,"The tech store I purchased this from sent it back,,,,,eventually I got a new or repaired machine approximately 3 weeks later.",tech store,negative,7,4,9,True,1.0,1.5128876215181604,False
+407,correct,After replacing the hard drive the battery stopped working  (3 months of use) which was frustrating.,hard drive,neutral,8,13,19,False,1.0,1.5015196176058043,True
+408,neutral,"I upgraded the memory and replaced the base Windows 7 Starter to Win 7 Home, and it runs just fine.",runs,positive,5,5,10,False,1.0,1.5,False
+409,correct,"Even though it is running Snow Leopard, 2.4 GHz C2D is a bit of an antiquated CPU and thus the occasional spinning wheel would appear when running Office Mac applications such as Word or Excel.",CPU,negative,5,10,5,False,1.0,1.5,True
+410,correct,"The port is secured to motherboard so when this  happens you can't see the plug at all, it's just gone.",port,neutral,5,5,10,True,1.0,1.5,True
+411,correct,"Since I keyboard over 100 wpm, I look for a unit that has a comfortble keyboard (no keys sticking or lagging, strange configuration of ""extra key"", etc.",keys,positive,10,5,5,True,1.0,1.5,True
+412,correct,Anyways I bought this two months ago and when I first brought it home it kept giving me a message about a vibration in the hard drive and it is putting it temporaly in save zone.,hard drive,negative,5,10,5,True,1.0,1.5,True
+413,negative,"Screen, keyboard, and mouse: If you cant see yourself spending the extra money to jump up to a Mac the beautiful screen, responsive island backlit keyboard, and fun multi-touch mouse is worth the extra money to me alone.",keyboard,neutral,5,10,5,True,1.0,1.5,False
+414,neutral,The right speaker did not work.,right speaker,negative,5,5,10,False,1.0,1.5,False
+415,correct,It has bein into the shop to get a new hardrive 2 times and to fix the touch control buttons on the keyboard!,keyboard,negative,5,10,5,True,1.0,1.5,True
+416,correct,"Yeah, of course smarty pants ""fix it now"")Software - Compared to the early 2011 edition I did see inbuilt applications crashing and it prompted me to send the report to Apple (which I promptly did).",inbuilt applications,negative,5,10,5,False,1.0,1.5,True
+417,correct,"Compared to similarly spec'd PCs, this machine is good value, well built and works easily right out of the box.",built,positive,10,5,5,False,1.0,1.5,True
+418,correct,"As a user of a PC, I will will admit that the macBook Pro has a better running system in which I found myself ""Getting the job done quicker.",running system,positive,10,5,5,False,1.0,1.5,True
+419,correct,The processor a AMD Semprom at 2.1 ghz is a bummer it does not have the power for HD or heavy computing.,computing,negative,5,10,5,False,1.0,1.5,True
+420,neutral,"the headphone and mic jack are in front of touch-pad making the touch-pad hard to use when using headphones/mic, not to mention the laptop was designed for right handed person.",headphones,negative,5,5,10,True,1.0,1.5,False
+421,negative,"I also love the design, the looks, the feel, and the my toshiba feature is wonderfull.",looks,positive,5,10,5,False,1.0,1.5,False
+422,correct,"you can find many laptops with the same performance and even better with lower price, but you cannot find the look, easy, applications, and the experience in mac.",look,positive,10,5,5,True,1.0,1.5,True
+423,correct,But see the macbook pro is different because it may have a huge price tag but it comes with the full software that you would actually need and most of it has free future updates.,software,positive,10,5,5,False,1.0,1.5,True
+424,neutral,"I would definitely reccomend this if you are in the market for an easy to use, stylish, fun, awesome computer.",use,positive,5,5,10,False,1.0,1.5,False
+425,neutral,  The board has a bad connector with the power supply and shortly after warrenty expires the power supply will start having issues.,warrenty,negative,5,5,10,True,1.0,1.5,False
+426,correct,Cords coming out the right for power plus cords coming out front for headphones/mic plus network connection on left make for a very messy setup with cords going every direction.,Cords,negative,5,10,5,True,1.0,1.5,True
+427,neutral,"Sure, the initial out of pocket expense is greater, but that should not dissuade anyone from the fact that these machines run like none other on the planet, and when I factor in all the money in that I wasted on Geek Squad and the latest patches to de-corrupt my infested PCs, it probably comes out about even anyhow.",expense,negative,5,5,10,False,1.0,1.5,False
+428,correct,I was disappointed when I realized that the keyboard doesn't light up on this model.,keyboard,negative,5,10,5,False,1.0,1.5,True
+429,correct,Windows Vista makes this computer almost unusable for online service.,online service,negative,5,10,5,False,1.0,1.5,True
+430,correct,"I contacted Acer and they are giving me FREE recovery DVDs, so don't go and pay for them, just ask for them and they should give them to you.",recovery DVDs,positive,10,5,5,False,1.0,1.5,True
+431,correct,"I love windows 7 but i can't give Toshiba any credit for that, unless y'all get serious about ergonomics and making required connections less obtrusive i will be looking to different manufacturer next time.",ergonomics,negative,5,10,5,False,1.0,1.5,True
+432,correct,The switchable graphic card is pretty sweet when you want gaming on the laptop.,switchable graphic card,positive,10,5,5,False,1.0,1.5,True
+433,positive,"Info: Windows failed to load because the kernal is missing, or corrupt.",Windows,negative,10,5,5,False,1.0,1.5,False
+434,negative,I dual boot with Linux and that other security-prone OS and it performs flawlessly.,security-prone OS,neutral,5,10,5,False,1.0,1.5,False
+435,correct,"After 2 months of complaints, Asus finally sent the right power supply to my techies.",techies,neutral,5,5,10,True,1.0,1.5,True
+436,correct,  This process continued to repeat itself until the mother board had been replaced 4 times and the hard drive replaced 3 times.,hard drive,negative,5,10,5,False,1.0,1.5,True
+437,neutral,The only thing i can say is that the touch pad doesnt work like it should all the time.,touch pad,negative,5,5,10,False,1.0,1.5,False
+438,correct,"The apple systems are over priced luxurys that arn't worth what they are being charged for, this model's specifications are far from being impressive and they only thing you get out of this is the apple name.",specifications,negative,5,10,5,False,1.0,1.5,True
+439,correct,"  It was loaded with Windows Vista Home Premium--delivered with only 1GB of RAM, and it was a *dog*.",1GB of RAM,negative,5,10,5,True,1.0,1.5,True
+440,correct,"It's so much easier to navigate through the operating system, to find files, and it runs a lot faster!",runs,positive,10,5,5,False,1.0,1.5,True
+441,correct,"In desparation, I called their Customer Service number and was told that my warranty had expired (2 days old) and that the priviledge of talking to a technician would cost me (""have your credit card ready"").",talking to a technician,negative,5,10,5,True,1.0,1.5,True
+442,correct,"Web access through the 3G network is so slow, it's very frustrating and VERY DISAPPOINTING.",3G network,negative,5,10,5,False,1.0,1.5,True
+443,correct,but now i have realized its a problem with this brand.,brand,negative,5,10,5,False,1.0,1.5,True
+444,neutral,Charger seems large for this class of computer.,Charger,negative,5,5,10,False,1.0,1.5,False
+445,correct,They sent it back with a huge crack in it and it still didn't work.,work,negative,5,10,5,False,1.0,1.5,True
+446,positive,"I edit and burn to DVD a lot of video, so I obviously could not live with a non-functioning drive.",drive,negative,10,5,5,False,1.0,1.5,False
+447,correct,"The Macbook is also made better, my computer has never got a virus, and the laptop runs just as fast as the first day I bought it.",runs,positive,10,5,5,False,1.0,1.5,True
+448,negative,All I will say now is that it was over two grand less expensive and so much better quality than my hunk of crap Vaio.,quality,positive,5,10,5,False,1.0,1.5,False
+449,correct,"I love the easy to see screen, and It works well for work, persoal or just play.",screen,positive,10,5,5,False,1.0,1.5,True
+450,negative,"How Toshiba handles the repair seems to vary, some folks  indicate that they were charged for even an intial fix, others had the  repair done 5 times.",repair,positive,5,10,5,False,1.0,1.5,False
+451,neutral,"Ever since I bought this laptop, so far I've experience nothing but constant break downs of the laptop and bad customer services I received over the phone with toshiba customer services hotlines.",customer services,negative,5,5,10,False,1.0,1.5,False
+452,correct,"It is so simple to use, I use it more than my desktop.",use,positive,10,5,5,False,1.0,1.5,True
+453,neutral,Oh and it has word and stuff but its a trial verion so after about a month or so when you go to open it it asks for a product key which didnt come with the computer and even after clicking cancel it wont let you use it at all I use the old word processer which works good.,word processer,positive,5,5,10,False,1.0,1.5,False
+454,correct,In the first moth of owning this computer its hardrive failed which had to be replaced.,hardrive,negative,5,10,5,False,1.0,1.5,True
+455,correct,"The system constantly overheats, the battery life is too short, the case is coming apart, and my core applications that I use every day in my work as a graphic artist run poorly.",battery life,negative,5,10,5,False,1.0,1.5,True

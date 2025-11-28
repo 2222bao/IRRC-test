@@ -1,0 +1,16 @@
+,wrong_label,sentence,aspect,label,positive,negative,neutral,implicit,disagreement,entropy,flag
+0,neutral,Joe's Pizza used to have the best slice until this pizzeria opened up.,slice,positive,6,6,8,False,1.0,1.5709505944546684,False
+1,negative,We were fans of the half-price Saturday night option until some inedible squid during a recent visit.,half-price Saturday night option,positive,6,8,6,False,1.0,1.5709505944546684,False
+2,negative,I grew up eating Dosa and have yet to find a place in NY to satisfy my taste buds.,Dosa,neutral,8,8,4,True,1.0,1.521928094887362,False
+3,negative,"I don't like Indian food too much and this was delicious, however you want to factor that into the equation.",Indian food,positive,7,9,4,False,1.0,1.5128876215181604,False
+4,correct,"However, in the summer of 2003, it seems the management has changed and the great big door has been replaced for a glass front ridding itself of the dark romantic getup.",management,neutral,7,4,9,False,1.0,1.5128876215181604,True
+5,correct,The prices were CHEAP compared to the quality of service and food.,service,positive,10,5,5,True,1.0,1.5,True
+6,correct,"If you live in new york city, you'll find better food at small restaurants outside of time square and spend half the amount.",food,negative,6,10,4,False,1.0,1.4854752972273344,True
+7,correct,Succulent steaks cooked precisely to your desired 'doneness' accompanied by salads and sides that don't look like leafy road kill.,salads,positive,10,6,4,True,1.0,1.4854752972273344,True
+8,negative,The staff is no nonsense.,staff,positive,6,10,4,False,1.0,1.4854752972273344,False
+9,correct,"BUt their best dish is thh Thai spiced curry noodles with shrimp - a dish that would cost $23.95 is most places, but it is $16 here.",cost,positive,11,4,5,True,1.0,1.4387586809150081,True
+10,neutral,Right off the major deegan you get ladies from all over the city.,ladies,positive,4,5,11,True,1.0,1.4387586809150081,False
+11,correct,If you like your music blasted and the system isnt that great and if you want to pay at least 100 dollar bottle minimun then you'll love it here.,bottle minimun,negative,6,11,3,False,1.0,1.4060075793123286,True
+12,negative,"We laughed when he finally offered us a dessert menu and we left a 10 percent tip, which was generous, I feel.",dessert menu,neutral,4,12,4,True,1.0,1.3709505944546687,False
+13,neutral,"However, in the summer of 2003, it seems the management has changed and the great big door has been replaced for a glass front ridding itself of the dark romantic getup.",door,positive,2,9,9,False,1.0,1.3689955935892817,False
+14,negative,They used shredded cheese on top!,shredded cheese,neutral,3,12,5,True,1.0,1.3527241956246543,False
